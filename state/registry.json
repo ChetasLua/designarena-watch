@@ -13455,7 +13455,7 @@
   },
   "heygen-video-1": {
    "video": {
-    "perSecond": 0.018,
+    "perSecond": 0.03,
     "perSecondReferenceToVideo": 0.05
    }
   },
