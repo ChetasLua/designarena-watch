@@ -612,7 +612,7 @@
    "router": false
   },
   "cherryblossom": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "imagetoimage"
@@ -625,7 +625,7 @@
    "router": false
   },
   "chestnut": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "logo",
@@ -6412,6 +6412,23 @@
    "provider": "tencent",
    "router": false
   },
+  "hy3d-3.6": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "agon_blender"
+    ]
+   },
+   "displayName": "Hy3D 3.6",
+   "id": "hy3d-3.6",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": false,
+   "provider": "tencent",
+   "router": false
+  },
   "hy4": {
    "active": true,
    "arenas": {
@@ -7454,7 +7471,7 @@
    "provider": "smallestai",
    "router": false
   },
-  "lithium-1015": {
+  "lithium-1112": {
    "active": true,
    "arenas": {
     "agents": [
@@ -7462,7 +7479,7 @@
     ]
    },
    "displayName": "Ling 3.2 Flash",
-   "id": "lithium-1015",
+   "id": "lithium-1112",
    "inputModalities": [
     "text",
     "image"
@@ -13809,7 +13826,7 @@
     "output": 0
    }
   },
-  "lithium-1015": {
+  "lithium-1112": {
    "text": {
     "input": 0.3,
     "output": 0.9
@@ -15594,10 +15611,6 @@
   },
   "lighthouse": {
    "displayName": "lighthouse",
-   "logoName": "private.png"
-  },
-  "lithium-1112": {
-   "displayName": "lithium-1112",
    "logoName": "private.png"
   },
   "lochness": {
