@@ -2300,6 +2300,42 @@
    "provider": "emergent",
    "router": false
   },
+  "ergo-1.0": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "agon_webapps",
+     "agon_html",
+     "fullstack",
+     "fullstack_gamedev",
+     "nativeapps",
+     "mobileapps",
+     "agentic_gamedev",
+     "agon_godot",
+     "agentic_3d",
+     "agon_dataviz",
+     "agon_slides",
+     "agon_slides_html"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg",
+     "ascii"
+    ]
+   },
+   "displayName": "Amazon Ergo",
+   "id": "ergo-1.0",
+   "inputModalities": [
+    "text"
+   ],
+   "openSource": true,
+   "provider": "amazonbedrock",
+   "router": false
+  },
   "ernie-5-5-flash-preview": {
    "active": true,
    "arenas": {
@@ -4016,6 +4052,51 @@
    "openSource": true,
    "provider": "zhipu",
    "router": false
+  },
+  "glm-5.4": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "mobileapps",
+     "agon_webapps",
+     "nativeapps",
+     "fullstack",
+     "agentic_gamedev",
+     "fullstack_gamedev",
+     "agon_godot",
+     "agentic_3d",
+     "agon_blender",
+     "agon_slides",
+     "agon_slides_html",
+     "agon_html",
+     "agon_dataviz",
+     "agon_code_art",
+     "agon_code_video",
+     "general_fallback",
+     "spreadsheet",
+     "agon_pdf",
+     "agon_video_edit"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "GLM 5.4",
+   "id": "glm-5.4",
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "openSource": false,
+   "provider": "zhipu",
+   "router": false,
+   "vision": true
   },
   "glm-5v-turbo": {
    "active": true,
@@ -10477,6 +10558,19 @@
    "provider": "same",
    "router": false
   },
+  "seed-tts-3.0": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "tts"
+    ]
+   },
+   "displayName": "Seed TTS 3.0",
+   "id": "seed-tts-3.0",
+   "openSource": false,
+   "provider": "bytedance",
+   "router": false
+  },
   "seedance-1.0-lite-ref": {
    "active": false,
    "arenas": {
@@ -12473,6 +12567,13 @@
     "output": 0
    }
   },
+  "ergo-1.0": {
+   "text": {
+    "cachedInput": 0.03,
+    "input": 1,
+    "output": 3
+   }
+  },
   "ernie-5-5-flash-preview": {
    "text": {
     "input": 0,
@@ -12904,6 +13005,13 @@
    }
   },
   "glm-5.3": {
+   "text": {
+    "cachedInput": 0.26,
+    "input": 1.4,
+    "output": 4.4
+   }
+  },
+  "glm-5.4": {
    "text": {
     "cachedInput": 0.26,
     "input": 1.4,
@@ -14546,6 +14654,12 @@
     "output": 30
    }
   },
+  "seed-tts-3.0": {
+   "text": {
+    "input": 20,
+    "output": 0
+   }
+  },
   "seedance-1.0-lite-ref": {
    "video": {
     "perSecond": 0.02
@@ -14927,6 +15041,11 @@
    "logoName": "amazon-polly.png",
    "website": "https://aws.amazon.com"
   },
+  "amazonbedrock": {
+   "displayName": "Amazon",
+   "logoName": "amazon-logo.png",
+   "website": "https://aws.amazon.com/bedrock"
+  },
   "amazonnova": {
    "displayName": "Amazon Nova",
    "logoName": "amazonnova-logo.png",
@@ -14956,6 +15075,10 @@
   },
   "apricot": {
    "displayName": "apricot",
+   "logoName": "private.png"
+  },
+  "arbela": {
+   "displayName": "arbela",
    "logoName": "private.png"
   },
   "arceeai": {

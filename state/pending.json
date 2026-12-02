@@ -2582,5 +2582,117 @@
    }
   ],
   "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-02T18:30:47Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `arbela`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**Amazon Ergo** \u00b7 Amazon (`ergo-1.0`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg, ascii"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $1/$3 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-02T18:30:47Z",
+    "title": "\ud83c\udd95 New model: Amazon Ergo",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**GLM 5.4** \u00b7 Zhipu AI (`glm-5.4`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $1.4/$4.4 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-02T18:30:47Z",
+    "title": "\ud83c\udd95 New model: GLM 5.4",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**Seed TTS 3.0** \u00b7 ByteDance (`seed-tts-3.0`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "tts"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $20/$0 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-02T18:30:47Z",
+    "title": "\ud83c\udd95 New model: Seed TTS 3.0",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1357990,
+    "description": "`amazonbedrock` \u00b7 https://aws.amazon.com/bedrock",
+    "fields": [],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-02T18:30:47Z",
+    "title": "\ud83c\udfe2 New lab on Design Arena: Amazon",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
  }
 ]
