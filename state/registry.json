@@ -150,6 +150,45 @@
    "provider": "pruna",
    "router": false
   },
+  "arbela": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "agon_webapps",
+     "agon_html",
+     "fullstack",
+     "fullstack_gamedev",
+     "nativeapps",
+     "mobileapps",
+     "agentic_gamedev",
+     "agon_godot",
+     "agentic_3d",
+     "agon_dataviz",
+     "agon_slides",
+     "agon_slides_html"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg",
+     "ascii"
+    ]
+   },
+   "displayName": "MiniMax-M4",
+   "id": "arbela",
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "openSource": true,
+   "provider": "minimax",
+   "router": false,
+   "vision": true
+  },
   "arkansas": {
    "active": true,
    "arenas": {
@@ -3680,7 +3719,7 @@
    "vision": true
   },
   "gemini-omni-flash-1.1": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "video",
@@ -9301,6 +9340,46 @@
     "generatesAudio": false
    }
   },
+  "ohio": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "agon_webapps",
+     "fullstack",
+     "agon_godot",
+     "agon_slides",
+     "agon_slides_html",
+     "agentic_gamedev",
+     "fullstack_gamedev",
+     "agentic_3d",
+     "agon_dataviz",
+     "agon_blender",
+     "nativeapps",
+     "mobileapps",
+     "agon_code_art",
+     "agon_code_video"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg",
+     "ascii"
+    ]
+   },
+   "displayName": "Muse Wonder Full",
+   "id": "ohio",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": false,
+   "provider": "meta",
+   "router": false,
+   "vision": true
+  },
   "olmo-3.1-32b-think": {
    "active": false,
    "arenas": {
@@ -12009,6 +12088,13 @@
   "apple": {
    "image": {
     "perImage": 0.005
+   }
+  },
+  "arbela": {
+   "text": {
+    "cachedInput": 0.05,
+    "input": 0.8,
+    "output": 3.1
    }
   },
   "arrow-1.1": {
@@ -15990,10 +16076,6 @@
    "displayName": "Odyssey",
    "logoName": "odyssey.png",
    "website": "https://odyssey.ml"
-  },
-  "ohio": {
-   "displayName": "ohio",
-   "logoName": "private.png"
   },
   "openai": {
    "displayName": "OpenAI",

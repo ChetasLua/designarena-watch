@@ -6,47 +6,6 @@
   },
   "embeds": [
    {
-    "color": 16096779,
-    "description": "**Pika H3 Flex** \u00b7 Pika (`plywood`)",
-    "fields": [
-     {
-      "inline": true,
-      "name": "Lab",
-      "value": "Pika"
-     },
-     {
-      "inline": true,
-      "name": "Open weights",
-      "value": "True"
-     },
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "video"
-     },
-     {
-      "inline": true,
-      "name": "Slot first seen",
-      "value": "2026-10-20T22:29:33Z .. 2026-10-26T10:39:50Z"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-10-29T19:29:31Z",
-    "title": "\ud83c\udfad Revealed: `plywood` \u2192 Pika H3 Flex",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 1096065,
     "description": "**Mischief 1** \u00b7 TBC (`mischief-1`)",
     "fields": [
@@ -2690,6 +2649,101 @@
     },
     "timestamp": "2026-12-02T18:30:47Z",
     "title": "\ud83c\udfe2 New lab on Design Arena: Amazon",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 16096779,
+    "description": "**MiniMax-M4** \u00b7 MiniMax (`arbela`)",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Lab",
+      "value": "MiniMax"
+     },
+     {
+      "inline": true,
+      "name": "Open weights",
+      "value": "True"
+     },
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg, ascii"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $0.8/$3.1 per M"
+     },
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-02T18:30:47Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-03T19:54:50Z",
+    "title": "\ud83c\udfad Revealed: `arbela` \u2192 MiniMax-M4",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 16096779,
+    "description": "**Muse Wonder Full** \u00b7 Meta (`ohio`)",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Lab",
+      "value": "Meta"
+     },
+     {
+      "inline": true,
+      "name": "Open weights",
+      "value": "False"
+     },
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg, ascii"
+     },
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-23T01:48:39Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-03T19:54:50Z",
+    "title": "\ud83c\udfad Revealed: `ohio` \u2192 Muse Wonder Full",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 3900150,
+    "description": "**Gemini Omni 1.1 Flash** \u00b7 Google (`gemini-omni-flash-1.1`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "active",
+      "value": "True \u2192 False"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-03T19:54:50Z",
+    "title": "\u270f\ufe0f Model changed: Gemini Omni 1.1 Flash",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
