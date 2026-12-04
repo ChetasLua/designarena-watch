@@ -9705,6 +9705,20 @@
    "provider": "playyy",
    "router": false
   },
+  "plover": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "tts",
+     "audiorealism"
+    ]
+   },
+   "displayName": "Spero v1",
+   "id": "plover",
+   "openSource": false,
+   "provider": "spero",
+   "router": false
+  },
   "plywood": {
    "active": true,
    "arenas": {
@@ -14561,6 +14575,12 @@
   "pelican": {
    "image": {
     "perImage": 0.03
+   }
+  },
+  "plover": {
+   "text": {
+    "input": 20,
+    "output": 0
    }
   },
   "plywood": {
