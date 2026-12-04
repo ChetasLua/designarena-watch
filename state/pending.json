@@ -6,53 +6,6 @@
   },
   "embeds": [
    {
-    "color": 1096065,
-    "description": "**Mischief 1** \u00b7 TBC (`mischief-1`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "imagetovideo"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "video perSecond 0.01"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-10-30T20:41:31Z",
-    "title": "\ud83c\udd95 New model: Mischief 1",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1357990,
-    "description": "`tbc` \u00b7 https://www.tbc.co",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-10-30T20:41:31Z",
-    "title": "\ud83c\udfe2 New lab on Design Arena: TBC",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 9133302,
     "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
     "fields": [
@@ -2744,6 +2697,96 @@
     },
     "timestamp": "2026-12-03T19:54:50Z",
     "title": "\u270f\ufe0f Model changed: Gemini Omni 1.1 Flash",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1096065,
+    "description": "**FLUX 3.1 Image** \u00b7 Black Forest Labs (`flux-3.1-image`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "image"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "image perImage 0.03"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-04T10:05:37Z",
+    "title": "\ud83c\udd95 New model: FLUX 3.1 Image",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**FLUX 3.1 Image Edit** \u00b7 Black Forest Labs (`flux-3.1-image-edit`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "imagetoimage"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "image perImage 0.03"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-04T10:05:37Z",
+    "title": "\ud83c\udd95 New model: FLUX 3.1 Image Edit",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**Qwen4-35B-A3B** \u00b7 Alibaba (`qwen4-35b-a3b`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg, ascii"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $0.06/$0.36 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-04T10:05:37Z",
+    "title": "\ud83c\udd95 New model: Qwen4-35B-A3B",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
