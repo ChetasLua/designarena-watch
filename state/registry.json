@@ -15549,6 +15549,10 @@
    "logoName": "deepseek-transparent.png",
    "website": "https://www.deepseek.com/"
   },
+  "delaware": {
+   "displayName": "Delaware",
+   "logoName": "private.png"
+  },
   "denali": {
    "displayName": "Bland AI",
    "logoName": "bland_ai.png"

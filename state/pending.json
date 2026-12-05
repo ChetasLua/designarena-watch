@@ -6,32 +6,6 @@
   },
   "embeds": [
    {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Family",
-      "value": "trees/wood \u2014 other live slots: aspen, birch, cedar, cypress, hazelnut, hemlock, larch, maple, oak, redwood, sequoia, spruce, willow"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-01T02:08:45Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `alder`",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 1096065,
     "description": "**Ideogram Vector** \u00b7 Ideogram (`ideogram-vector-1`)",
     "fields": [
@@ -2824,6 +2798,26 @@
     },
     "timestamp": "2026-12-05T01:40:59Z",
     "title": "\u270f\ufe0f Model changed: GLM-5.4",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-05T18:27:56Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `delaware`",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
