@@ -8,26 +8,6 @@
    {
     "color": 9133302,
     "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-10-31T05:29:49Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `calfhollow`",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
     "fields": [
      {
       "inline": false,
@@ -2773,6 +2753,77 @@
     },
     "timestamp": "2026-12-04T18:59:14Z",
     "title": "\ud83c\udfad Revealed: `plover` \u2192 Spero v1",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1357990,
+    "description": "`patientdesk` \u00b7 https://spero.patientdesk.ai",
+    "fields": [],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-05T01:40:59Z",
+    "title": "\ud83c\udfe2 New lab on Design Arena: PatientDesk",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 3900150,
+    "description": "**Replit** \u00b7 Replit (`replit-slides`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "active",
+      "value": "True \u2192 False"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-05T01:40:59Z",
+    "title": "\u270f\ufe0f Model changed: Replit",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 3900150,
+    "description": "**Spero v1** \u00b7 PatientDesk (`plover`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "provider",
+      "value": "spero \u2192 patientdesk"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-05T01:40:59Z",
+    "title": "\u270f\ufe0f Model changed: Spero v1",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 3900150,
+    "description": "**GLM-5.4** \u00b7 Zhipu AI (`glm-5.4`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "displayName",
+      "value": "GLM 5.4 \u2192 GLM-5.4"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-05T01:40:59Z",
+    "title": "\u270f\ufe0f Model changed: GLM-5.4",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
