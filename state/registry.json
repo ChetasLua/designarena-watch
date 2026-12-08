@@ -7023,6 +7023,19 @@
     "generatesAudio": false
    }
   },
+  "kentucky": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "slides"
+    ]
+   },
+   "displayName": "Manus 2.0",
+   "id": "kentucky",
+   "openSource": false,
+   "provider": "manus",
+   "router": false
+  },
   "kestrel": {
    "active": false,
    "arenas": {
@@ -16011,6 +16024,10 @@
   },
   "mars": {
    "displayName": "mars",
+   "logoName": "private.png"
+  },
+  "maryland": {
+   "displayName": "Maryland",
    "logoName": "private.png"
   },
   "may": {
