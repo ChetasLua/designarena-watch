@@ -2751,7 +2751,7 @@
    "router": false
   },
   "flux-3-image-edit": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "imagetoimage"
@@ -2851,7 +2851,7 @@
    "router": false
   },
   "flux-kontext-max": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "logo",
@@ -2866,7 +2866,7 @@
    "router": false
   },
   "flux-kontext-max-edit": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "imagetoimage"
@@ -2879,7 +2879,7 @@
    "router": false
   },
   "flux-kontext-pro": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "logo",
@@ -2894,7 +2894,7 @@
    "router": false
   },
   "flux-kontext-pro-edit": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "imagetoimage"
@@ -2907,7 +2907,7 @@
    "router": false
   },
   "flux-pro-1.1-ultra": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "logo",
@@ -7430,7 +7430,7 @@
    }
   },
   "kling-v2.6-pro": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "video",
@@ -7765,7 +7765,7 @@
    "router": false
   },
   "ltx-2-19b": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "video",
@@ -8075,7 +8075,7 @@
    "router": false
   },
   "mai-image-2.5": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "image",
@@ -8107,7 +8107,7 @@
    "router": false
   },
   "mai-image-2.6-flash": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "image",
@@ -10928,7 +10928,7 @@
    }
   },
   "seedream-4.0": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "logo",
@@ -11027,7 +11027,7 @@
    "router": false
   },
   "seedream-v4-edit": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "imagetoimage"
@@ -11040,7 +11040,7 @@
    "router": false
   },
   "seedream-v4-edit-4k": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "imagetoimage"
@@ -11053,7 +11053,7 @@
    "router": false
   },
   "seedream-v45-edit": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "imagetoimage"
@@ -15443,6 +15443,10 @@
    "displayName": "Boogu",
    "logoName": "boogu.png"
   },
+  "buoy": {
+   "displayName": "buoy",
+   "logoName": "private.png"
+  },
   "buttercup": {
    "displayName": "buttercup",
    "logoName": "private.png"
@@ -15911,6 +15915,10 @@
    "displayName": "iowa",
    "logoName": "private.png"
   },
+  "jetty": {
+   "displayName": "jetty",
+   "logoName": "private.png"
+  },
   "jules": {
    "displayName": "Google",
    "logoName": "jules-logo.png"
@@ -16322,6 +16330,10 @@
    "logoName": "perceptis.png",
    "website": "https://perceptis.ai"
   },
+  "pier": {
+   "displayName": "pier",
+   "logoName": "private.png"
+  },
   "pika": {
    "displayName": "Pika",
    "logoName": "pika-labs-logo.png"
@@ -16505,12 +16517,20 @@
    "displayName": "sentry",
    "logoName": "private.png"
   },
+  "shoal": {
+   "displayName": "shoal",
+   "logoName": "private.png"
+  },
   "siege-tank": {
    "displayName": "Siege Tank",
    "logoName": "private.png"
   },
   "silo": {
    "displayName": "silo",
+   "logoName": "private.png"
+  },
+  "sleet": {
+   "displayName": "sleet",
    "logoName": "private.png"
   },
   "slidesgpt": {

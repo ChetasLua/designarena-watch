@@ -11,54 +11,6 @@
     "fields": [
      {
       "inline": false,
-      "name": "Added in the same poll",
-      "value": "`idaho`, `rowan`"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-03T02:28:17Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `rowan`",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Family",
-      "value": "places (US states) \u2014 other live slots: vermont"
-     },
-     {
-      "inline": false,
-      "name": "Added in the same poll",
-      "value": "`idaho`, `rowan`"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-03T02:28:17Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `idaho`",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
       "name": "Family",
       "value": "places (US states) \u2014 other live slots: idaho, vermont"
      },
@@ -2832,6 +2784,110 @@
     },
     "timestamp": "2026-12-09T01:31:25Z",
     "title": "\u270f\ufe0f 5 model rows changed",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Added in the same poll",
+      "value": "`buoy`, `jetty`, `pier`, `shoal`, `sleet`"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-09T13:33:04Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `buoy`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Added in the same poll",
+      "value": "`buoy`, `jetty`, `pier`, `shoal`, `sleet`"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-09T13:33:04Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `jetty`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Added in the same poll",
+      "value": "`buoy`, `jetty`, `pier`, `shoal`, `sleet`"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-09T13:33:04Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `shoal`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Added in the same poll",
+      "value": "`buoy`, `jetty`, `pier`, `shoal`, `sleet`"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-09T13:33:04Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `pier`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Added in the same poll",
+      "value": "`buoy`, `jetty`, `pier`, `shoal`, `sleet`"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-09T13:33:04Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `sleet`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 3900150,
+    "description": "**FLUX.1 Kontext Pro** \u00b7 active: True \u2192 False\n**FLUX.1 Kontext Max** \u00b7 active: True \u2192 False\n**FLUX.1 [pro] Ultra** \u00b7 active: True \u2192 False\n**FLUX Kontext Pro Edit** \u00b7 active: True \u2192 False\n**FLUX Kontext Max Edit** \u00b7 active: True \u2192 False\n**Seedream 4.0** \u00b7 active: True \u2192 False\n**Seedream 4.5 Edit** \u00b7 active: True \u2192 False\n**Seedream 4.0 Edit** \u00b7 active: True \u2192 False\n**Seedream 4.0 Edit 4K** \u00b7 active: True \u2192 False\n**Kling v2.6 Pro** \u00b7 active: True \u2192 False\n**LTX-2 19B** \u00b7 active: True \u2192 False\n**MAI-Image-2.5** \u00b7 active: True \u2192 False\n**MAI-Image-2.6 Flash** \u00b7 active: True \u2192 False\n**FLUX 3 Image Edit** \u00b7 active: True \u2192 False",
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-09T13:33:04Z",
+    "title": "\u270f\ufe0f 14 model rows changed",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
