@@ -6,81 +6,6 @@
   },
   "embeds": [
    {
-    "color": 1096065,
-    "description": "**Claude Opus 5.5 (max)** \u00b7 Anthropic (`claude-opus-5-5-max`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $4/$20 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-02T10:06:06Z",
-    "title": "\ud83c\udd95 New model: Claude Opus 5.5 (max)",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**Claude Opus 5.5 (high)** \u00b7 Anthropic (`claude-opus-5-5-high`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $4/$20 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-02T10:06:06Z",
-    "title": "\ud83c\udd95 New model: Claude Opus 5.5 (high)",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**GPT-6.1 Sol (max)** \u00b7 OpenAI (`gpt-6.1-sol-max`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $2/$10 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-02T10:06:06Z",
-    "title": "\ud83c\udd95 New model: GPT-6.1 Sol (max)",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 9133302,
     "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
     "fields": [
@@ -2834,6 +2759,79 @@
     },
     "timestamp": "2026-12-08T04:34:54Z",
     "title": "\ud83d\udd75\ufe0f New stealth model: `maryland`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1096065,
+    "description": "**Nano Banana 3** \u00b7 Google (`nano-banana-3`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "image, logo, graphicdesign, imagetoimage"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "image perImage 0.04"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-09T01:31:25Z",
+    "title": "\ud83c\udd95 New model: Nano Banana 3",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**Muse Ember 1.1** \u00b7 Meta (`muse-ember-1.1`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg, ascii"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $0.07/$0.35 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-09T01:31:25Z",
+    "title": "\ud83c\udd95 New model: Muse Ember 1.1",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 3900150,
+    "description": "**Claude Sonnet 4.5** \u00b7 active: True \u2192 False\n**Murf AI Gen2** \u00b7 active: True \u2192 False\n**Gemini 3.5 Flash** \u00b7 active: True \u2192 False\n**Gemini 3.7 Flash** \u00b7 active: True \u2192 False\n**Flint** \u00b7 active: True \u2192 False",
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-09T01:31:25Z",
+    "title": "\u270f\ufe0f 5 model rows changed",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],

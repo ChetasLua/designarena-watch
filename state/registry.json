@@ -1278,7 +1278,7 @@
    "vision": true
   },
   "claude-sonnet-4-5-20250929": {
-   "active": true,
+   "active": false,
    "arenas": {
     "agents": [
      "agon_webapps"
@@ -2544,7 +2544,7 @@
    "router": false
   },
   "flint": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "website",
@@ -3431,7 +3431,7 @@
    "vision": true
   },
   "gemini-3.5-flash": {
-   "active": true,
+   "active": false,
    "arenas": {
     "agents": [
      "agon_webapps",
@@ -3509,7 +3509,7 @@
    "vision": true
   },
   "gemini-3.7-flash": {
-   "active": true,
+   "active": false,
    "arenas": {
     "agents": [
      "agon_webapps",
@@ -8949,7 +8949,7 @@
    "router": false
   },
   "murf_gen2": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "tts"
@@ -8960,6 +8960,45 @@
    "openSource": false,
    "provider": "murf",
    "router": false
+  },
+  "muse-ember-1.1": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "agon_webapps",
+     "agon_html",
+     "fullstack",
+     "fullstack_gamedev",
+     "nativeapps",
+     "mobileapps",
+     "agentic_gamedev",
+     "agon_godot",
+     "agentic_3d",
+     "agon_dataviz",
+     "agon_slides",
+     "agon_slides_html"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg",
+     "ascii"
+    ]
+   },
+   "displayName": "Muse Ember 1.1",
+   "id": "muse-ember-1.1",
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "openSource": false,
+   "provider": "meta",
+   "router": false,
+   "vision": true
   },
   "muse-glimmer-30b": {
    "active": true,
@@ -9169,6 +9208,26 @@
    },
    "displayName": "Nano Banana 2.1",
    "id": "nano-banana-2.1",
+   "inputModalities": [
+    "image",
+    "text"
+   ],
+   "openSource": false,
+   "provider": "google",
+   "router": false
+  },
+  "nano-banana-3": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "image",
+     "logo",
+     "graphicdesign",
+     "imagetoimage"
+    ]
+   },
+   "displayName": "Nano Banana 3",
+   "id": "nano-banana-3",
    "inputModalities": [
     "image",
     "text"
@@ -14426,6 +14485,13 @@
     "output": 0
    }
   },
+  "muse-ember-1.1": {
+   "text": {
+    "cachedInput": 0.002,
+    "input": 0.07,
+    "output": 0.35
+   }
+  },
   "muse-glimmer-30b": {
    "text": {
     "input": 0.35,
@@ -14473,6 +14539,11 @@
   "nano-banana-2.1": {
    "image": {
     "perImage": 0.08
+   }
+  },
+  "nano-banana-3": {
+   "image": {
+    "perImage": 0.04
    }
   },
   "nemotron-3-ultra-550b-a55b": {
