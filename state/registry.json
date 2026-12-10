@@ -2156,6 +2156,25 @@
    "provider": "deepseek",
    "router": false
   },
+  "delaware": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "multitovideo",
+     "multimodaltovideo",
+     "video",
+     "imagetovideo"
+    ]
+   },
+   "displayName": "FLUX 3.1 Video (Quality)",
+   "id": "delaware",
+   "openSource": false,
+   "provider": "black_forest_labs",
+   "router": false,
+   "video": {
+    "generatesAudio": true
+   }
+  },
   "denali": {
    "active": false,
    "arenas": {
@@ -6962,6 +6981,25 @@
    "provider": "inworld",
    "router": false
   },
+  "iowa": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "video",
+     "imagetovideo",
+     "multitovideo",
+     "multimodaltovideo"
+    ]
+   },
+   "displayName": "Boreal-H3",
+   "id": "iowa",
+   "openSource": false,
+   "provider": "creatify",
+   "router": false,
+   "video": {
+    "generatesAudio": true
+   }
+  },
   "juniper": {
    "active": false,
    "arenas": {
@@ -8264,6 +8302,25 @@
    "router": false,
    "video": {
     "generatesAudio": false
+   }
+  },
+  "maryland": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "multitovideo",
+     "multimodaltovideo",
+     "video",
+     "imagetovideo"
+    ]
+   },
+   "displayName": "FLUX 3.1 Video (Fast)",
+   "id": "maryland",
+   "openSource": false,
+   "provider": "black_forest_labs",
+   "router": false,
+   "video": {
+    "generatesAudio": true
    }
   },
   "maya1_tts": {
@@ -14010,6 +14067,11 @@
     "output": 0
    }
   },
+  "iowa": {
+   "video": {
+    "perSecond": 0.04
+   }
+  },
   "juniper": {
    "image": {
     "perImage": 0.01
@@ -15597,6 +15659,11 @@
    "displayName": "Anything",
    "logoName": "create-logo.png"
   },
+  "creatify": {
+   "displayName": "Creatify",
+   "logoName": "creatify-logo.png",
+   "website": "https://creatify.ai"
+  },
   "cursor": {
    "displayName": "Cursor",
    "logoName": "cursor_logo.png",
@@ -15911,10 +15978,6 @@
    "logoName": "inworld-logo.png",
    "website": "https://inworld.ai"
   },
-  "iowa": {
-   "displayName": "iowa",
-   "logoName": "private.png"
-  },
   "jetty": {
    "displayName": "jetty",
    "logoName": "private.png"
@@ -16047,6 +16110,14 @@
   },
   "lupine": {
    "displayName": "lupine",
+   "logoName": "private.png"
+  },
+  "lychee-dc13": {
+   "displayName": "lychee-dc13",
+   "logoName": "private.png"
+  },
+  "lychee-de1": {
+   "displayName": "lychee-de1",
    "logoName": "private.png"
   },
   "macaly": {

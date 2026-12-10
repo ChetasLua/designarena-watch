@@ -8,71 +8,6 @@
    {
     "color": 9133302,
     "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Family",
-      "value": "places (US states) \u2014 other live slots: idaho, vermont"
-     },
-     {
-      "inline": false,
-      "name": "Added in the same poll",
-      "value": "`alabama`, `california`, `texas`"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-03T09:55:33Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `texas`",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Added in the same poll",
-      "value": "`alabama`, `california`, `texas`"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-03T09:55:33Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `california`",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Added in the same poll",
-      "value": "`alabama`, `california`, `texas`"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-03T09:55:33Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `alabama`",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
     "fields": [],
     "footer": {
      "text": "designarena.ai/api/registry"
@@ -2888,6 +2823,161 @@
     },
     "timestamp": "2026-12-09T13:33:04Z",
     "title": "\u270f\ufe0f 14 model rows changed",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 16096779,
+    "description": "**FLUX 3.1 Video (Quality)** \u00b7 Black Forest Labs (`delaware`)",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Lab",
+      "value": "Black Forest Labs"
+     },
+     {
+      "inline": true,
+      "name": "Open weights",
+      "value": "False"
+     },
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "multitovideo, multimodaltovideo, video, imagetovideo"
+     },
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-05T18:27:56Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-10T04:31:00Z",
+    "title": "\ud83c\udfad Revealed: `delaware` \u2192 FLUX 3.1 Video (Quality)",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 16096779,
+    "description": "**Boreal-H3** \u00b7 Creatify (`iowa`)",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Lab",
+      "value": "Creatify"
+     },
+     {
+      "inline": true,
+      "name": "Open weights",
+      "value": "False"
+     },
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "video, imagetovideo, multitovideo, multimodaltovideo"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "video perSecond 0.04"
+     },
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-24T16:23:14Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-10T04:31:00Z",
+    "title": "\ud83c\udfad Revealed: `iowa` \u2192 Boreal-H3",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 16096779,
+    "description": "**FLUX 3.1 Video (Fast)** \u00b7 Black Forest Labs (`maryland`)",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Lab",
+      "value": "Black Forest Labs"
+     },
+     {
+      "inline": true,
+      "name": "Open weights",
+      "value": "False"
+     },
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "multitovideo, multimodaltovideo, video, imagetovideo"
+     },
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-08T04:34:54Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-10T04:31:00Z",
+    "title": "\ud83c\udfad Revealed: `maryland` \u2192 FLUX 3.1 Video (Fast)",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Added in the same poll",
+      "value": "`lychee-dc13`, `lychee-de1`"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-10T04:31:00Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `lychee-dc13`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Added in the same poll",
+      "value": "`lychee-dc13`, `lychee-de1`"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-10T04:31:00Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `lychee-de1`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1357990,
+    "description": "`creatify` \u00b7 https://creatify.ai",
+    "fields": [],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-10T04:31:00Z",
+    "title": "\ud83c\udfe2 New lab on Design Arena: Creatify",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
