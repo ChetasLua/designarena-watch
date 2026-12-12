@@ -179,3 +179,4 @@
 {"type": "stealth_added", "codename": "lychee-dc13", "displayName": "lychee-dc13", "family": null, "family_siblings": [], "date_hint": null, "batch": ["lychee-dc13", "lychee-de1"], "at": "2026-12-10T04:31:00Z"}
 {"type": "stealth_added", "codename": "lychee-de1", "displayName": "lychee-de1", "family": null, "family_siblings": [], "date_hint": null, "batch": ["lychee-dc13", "lychee-de1"], "at": "2026-12-10T04:31:00Z"}
 {"type": "provider_added", "provider": "creatify", "displayName": "Creatify", "website": "https://creatify.ai", "at": "2026-12-10T04:31:00Z"}
+{"type": "model_added", "model": {"id": "gpt-6.3-astra-max", "name": "GPT-6.3 Astra (max)", "lab": "OpenAI", "provider": "openai", "active": true, "openSource": false, "arenas": ["website", "gamedev", "3d", "dataviz", "uicomponent", "svg"], "price": {"text": {"input": 8, "output": 40, "cachedInput": 0.4, "cacheWrite": 10}}}, "at": "2026-12-12T03:19:56Z"}

@@ -5470,6 +5470,51 @@
    "router": false,
    "vision": true
   },
+  "gpt-6.3-astra-max": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "mobileapps",
+     "agon_webapps",
+     "nativeapps",
+     "fullstack",
+     "agentic_gamedev",
+     "fullstack_gamedev",
+     "agon_godot",
+     "agentic_3d",
+     "agon_blender",
+     "agon_slides",
+     "agon_slides_html",
+     "agon_html",
+     "agon_dataviz",
+     "agon_code_art",
+     "agon_code_video",
+     "general_fallback",
+     "spreadsheet",
+     "agon_pdf",
+     "agon_video_edit"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "GPT-6.3 Astra (max)",
+   "id": "gpt-6.3-astra-max",
+   "inputModalities": [
+    "text",
+    "image",
+    "audio"
+   ],
+   "openSource": false,
+   "provider": "openai",
+   "router": false,
+   "vision": true
+  },
   "gpt-image-1": {
    "active": false,
    "arenas": {
@@ -8800,6 +8845,9 @@
   "mistral-large-4-oss": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_webapps"
+    ],
     "models": [
      "website",
      "3d",
@@ -13657,6 +13705,14 @@
     "cachedInput": 0.1,
     "input": 2,
     "output": 10
+   }
+  },
+  "gpt-6.3-astra-max": {
+   "text": {
+    "cacheWrite": 10,
+    "cachedInput": 0.4,
+    "input": 8,
+    "output": 40
    }
   },
   "gpt-image-1": {

@@ -6,26 +6,6 @@
   },
   "embeds": [
    {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-04T02:38:31Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `bonsai`",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 16096779,
     "description": "**GPT Image 2.6 Flare (quality: low, complexity: low)** \u00b7 OpenAI (`alder`)",
     "fields": [
@@ -2978,6 +2958,42 @@
     },
     "timestamp": "2026-12-10T04:31:00Z",
     "title": "\ud83c\udfe2 New lab on Design Arena: Creatify",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1096065,
+    "description": "**GPT-6.3 Astra (max)** \u00b7 OpenAI (`gpt-6.3-astra-max`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $8/$40 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-12T03:19:56Z",
+    "title": "\ud83c\udd95 New model: GPT-6.3 Astra (max)",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
