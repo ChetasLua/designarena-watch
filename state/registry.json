@@ -7714,7 +7714,7 @@
    "router": false
   },
   "lithium-1112": {
-   "active": true,
+   "active": false,
    "arenas": {
     "agents": [
      "agon_webapps"
@@ -12917,8 +12917,8 @@
   },
   "ernie-5-5-flash-preview": {
    "text": {
-    "input": 0,
-    "output": 0
+    "input": 0.28,
+    "output": 1.13
    }
   },
   "ernie-image": {
