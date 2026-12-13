@@ -6,42 +6,6 @@
   },
   "embeds": [
    {
-    "color": 1096065,
-    "description": "**Qwen Image 3.0 Pro** \u00b7 Alibaba (`qwen-image-3.0-pro`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "image, imagetoimage"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "image perImage 0.075"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-05T10:25:14Z",
-    "title": "\ud83c\udd95 New model: Qwen Image 3.0 Pro",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 16096779,
     "description": "**Ling 3.2 Flash** \u00b7 Ant Group (`lithium-1015`)",
     "fields": [
@@ -2824,6 +2788,26 @@
     },
     "timestamp": "2026-12-12T18:35:53Z",
     "title": "\u270f\ufe0f Model changed: Ling 3.2 Flash",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-13T07:43:22Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `titanium_pegasus`",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],

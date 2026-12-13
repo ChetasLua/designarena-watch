@@ -16792,6 +16792,10 @@
    "logoName": "thudm.png",
    "website": "https://huggingface.co/zai-org/GLM-4-32B-0414"
   },
+  "titanium_pegasus": {
+   "displayName": "Titanium Pegasus",
+   "logoName": "private.png"
+  },
   "tomato": {
    "displayName": "tomato",
    "logoName": "private.png"
