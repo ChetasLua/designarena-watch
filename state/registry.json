@@ -1498,7 +1498,7 @@
    "inputModalities": [
     "text"
    ],
-   "openSource": true,
+   "openSource": false,
    "provider": "mistral",
    "router": false
   },
@@ -2967,7 +2967,7 @@
    },
    "displayName": "Fun Realtime TTS",
    "id": "fun-realtime-tts",
-   "openSource": true,
+   "openSource": false,
    "provider": "alibaba",
    "router": false
   },
@@ -9544,7 +9544,7 @@
    }
   },
   "ohio": {
-   "active": true,
+   "active": false,
    "arenas": {
     "agents": [
      "agon_webapps",
@@ -10193,7 +10193,7 @@
    },
    "displayName": "Qwen3 TTS Flash",
    "id": "qwen3-tts",
-   "openSource": true,
+   "openSource": false,
    "provider": "alibaba",
    "router": false
   },
@@ -12001,7 +12001,7 @@
    },
    "displayName": "Wan v2.6",
    "id": "wan-v2.6-ref",
-   "openSource": true,
+   "openSource": false,
    "provider": "alibaba",
    "router": false,
    "video": {
@@ -15684,7 +15684,7 @@
   },
   "cognition": {
    "displayName": "Cognition",
-   "logoName": "devin.png"
+   "logoName": "cognition.svg"
   },
   "cohere": {
    "displayName": "Cohere",
@@ -16067,10 +16067,6 @@
    "displayName": "kansas",
    "logoName": "private.png"
   },
-  "kentucky": {
-   "displayName": "kentucky",
-   "logoName": "private.png"
-  },
   "kestrel": {
    "displayName": "kestrel",
    "logoName": "private.png"
@@ -16267,6 +16263,10 @@
    "displayName": "Meta",
    "logoName": "metalogo.png",
    "website": "https://meta.ai"
+  },
+  "michigan": {
+   "displayName": "michigan",
+   "logoName": "private.png"
   },
   "microsoft": {
    "displayName": "Microsoft",
