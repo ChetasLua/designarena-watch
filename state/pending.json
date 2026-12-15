@@ -6,47 +6,6 @@
   },
   "embeds": [
    {
-    "color": 16096779,
-    "description": "**Inkling 2 Small** \u00b7 Thinking Machines (`california`)",
-    "fields": [
-     {
-      "inline": true,
-      "name": "Lab",
-      "value": "Thinking Machines"
-     },
-     {
-      "inline": true,
-      "name": "Open weights",
-      "value": "True"
-     },
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, gamedev, 3d"
-     },
-     {
-      "inline": true,
-      "name": "Slot first seen",
-      "value": "2026-11-03T09:55:33Z"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-06T03:39:24Z",
-    "title": "\ud83c\udfad Revealed: `california` \u2192 Inkling 2 Small",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 9133302,
     "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
     "fields": [
@@ -2775,6 +2734,157 @@
     },
     "timestamp": "2026-12-14T10:45:48Z",
     "title": "\u270f\ufe0f 5 model rows changed",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Added in the same poll",
+      "value": "`fjord`, `inlet`"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-15T08:01:27Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `fjord`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 9133302,
+    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Added in the same poll",
+      "value": "`fjord`, `inlet`"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-15T08:01:27Z",
+    "title": "\ud83d\udd75\ufe0f New stealth model: `inlet`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**Step 5** \u00b7 StepFun (`step-5`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $1/$2.7 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-15T08:01:27Z",
+    "title": "\ud83c\udd95 New model: Step 5",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**DeepSeek-V4.1-Flash (1214)** \u00b7 DeepSeek (`deepseek-v4-1-flash-1214`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $0.3/$1.2 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-15T08:01:27Z",
+    "title": "\ud83c\udd95 New model: DeepSeek-V4.1-Flash (1214)",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**Kling 4.5 Preview** \u00b7 KlingAI (`kling-v4.5-preview`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "video, imagetovideo, multitovideo"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "video perSecond 0.197"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-15T08:01:27Z",
+    "title": "\ud83c\udd95 New model: Kling 4.5 Preview",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**MiniMax-M4-Highspeed** \u00b7 MiniMax (`minimax-m4-highspeed`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $1.6/$6.2 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-15T08:01:27Z",
+    "title": "\ud83c\udd95 New model: MiniMax-M4-Highspeed",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
