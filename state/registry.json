@@ -7023,6 +7023,19 @@
    "router": false,
    "vision": true
   },
+  "inlet": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "svg"
+    ]
+   },
+   "displayName": "Arrow 2.5 Telos",
+   "id": "inlet",
+   "openSource": false,
+   "provider": "quiver",
+   "router": false
+  },
   "intellect-3": {
    "active": false,
    "arenas": {
@@ -14086,6 +14099,11 @@
     "perSecond": 0.18
    }
   },
+  "hawaii": {
+   "image": {
+    "perImage": 0.33
+   }
+  },
   "hazel": {
    "image": {
     "perImage": 0.034
@@ -14257,6 +14275,12 @@
     "cachedInput": 0.015,
     "input": 0.15,
     "output": 0.5
+   }
+  },
+  "inlet": {
+   "text": {
+    "input": 6,
+    "output": 30
    }
   },
   "intellect-3": {
