@@ -9854,6 +9854,34 @@
     "generatesAudio": true
    }
   },
+  "p-image-2-max": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "image",
+     "imagetoimage"
+    ]
+   },
+   "displayName": "P-Image-2 (Max)",
+   "id": "p-image-2-max",
+   "openSource": false,
+   "provider": "pruna",
+   "router": false
+  },
+  "p-image-2-speed": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "image",
+     "imagetoimage"
+    ]
+   },
+   "displayName": "P-Image-2 (Speed)",
+   "id": "p-image-2-speed",
+   "openSource": false,
+   "provider": "pruna",
+   "router": false
+  },
   "p-video-2": {
    "active": false,
    "arenas": {
@@ -14995,6 +15023,16 @@
    "video": {
     "perSecond": 0.05,
     "perSecondReferenceToVideo": 0.09
+   }
+  },
+  "p-image-2-max": {
+   "image": {
+    "perImage": 0.03
+   }
+  },
+  "p-image-2-speed": {
+   "image": {
+    "perImage": 0.006
    }
   },
   "p-video-2": {
