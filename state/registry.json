@@ -481,6 +481,20 @@
    "provider": "boogu",
    "router": false
   },
+  "buoy": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "image",
+     "imagetoimage"
+    ]
+   },
+   "displayName": "P-Image-2 (Cost)",
+   "id": "buoy",
+   "openSource": false,
+   "provider": "pruna",
+   "router": false
+  },
   "caffeine": {
    "active": false,
    "arenas": {
@@ -9263,6 +9277,26 @@
    "provider": "meta",
    "router": false
   },
+  "muse-image-2.0": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "image",
+     "logo",
+     "graphicdesign",
+     "imagetoimage"
+    ]
+   },
+   "displayName": "Muse Image 2",
+   "id": "muse-image-2.0",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": false,
+   "provider": "meta",
+   "router": false
+  },
   "muse-spark-1.2": {
    "active": true,
    "arenas": {
@@ -11301,6 +11335,20 @@
    "provider": "openai",
    "router": false
   },
+  "shoal": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "image",
+     "imagetoimage"
+    ]
+   },
+   "displayName": "P-Image-2 (Quality)",
+   "id": "shoal",
+   "openSource": false,
+   "provider": "pruna",
+   "router": false
+  },
   "silk-mulberry-1.5": {
    "active": true,
    "arenas": {
@@ -11662,6 +11710,26 @@
    "openSource": false,
    "provider": "pruna",
    "router": false
+  },
+  "titanium_pegasus": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "video",
+     "imagetovideo",
+     "multitovideo",
+     "multimodaltovideo",
+     "videotovideo"
+    ]
+   },
+   "displayName": "Muse Video 2",
+   "id": "titanium_pegasus",
+   "openSource": false,
+   "provider": "meta",
+   "router": false,
+   "video": {
+    "generatesAudio": true
+   }
   },
   "tomato": {
    "active": true,
@@ -12575,6 +12643,11 @@
   "boogu-image": {
    "image": {
     "perImage": 0.04
+   }
+  },
+  "buoy": {
+   "image": {
+    "perImage": 0.003
    }
   },
   "caffeine": {
@@ -14811,6 +14884,11 @@
     "perImage": 0.01
    }
   },
+  "muse-image-2.0": {
+   "image": {
+    "perImage": 0.01
+   }
+  },
   "muse-spark-1.2": {
    "text": {
     "cachedInput": 0.15,
@@ -15334,6 +15412,11 @@
     "output": 30
    }
   },
+  "shoal": {
+   "image": {
+    "perImage": 0.008
+   }
+  },
   "silk-mulberry-1.5": {
    "text": {
     "input": 15,
@@ -15758,10 +15841,6 @@
    "displayName": "Boogu",
    "logoName": "boogu.png"
   },
-  "buoy": {
-   "displayName": "buoy",
-   "logoName": "private.png"
-  },
   "buttercup": {
    "displayName": "buttercup",
    "logoName": "private.png"
@@ -15956,10 +16035,6 @@
    "displayName": "DeepSeek",
    "logoName": "deepseek-transparent.png",
    "website": "https://www.deepseek.com/"
-  },
-  "delaware": {
-   "displayName": "Delaware",
-   "logoName": "private.png"
   },
   "denali": {
    "displayName": "Bland AI",
@@ -16221,10 +16296,6 @@
    "displayName": "Indigo",
    "logoName": "private.png"
   },
-  "inlet": {
-   "displayName": "inlet",
-   "logoName": "private.png"
-  },
   "internal": {
    "displayName": "Internal",
    "logoName": "private.png"
@@ -16431,10 +16502,6 @@
   },
   "mars": {
    "displayName": "mars",
-   "logoName": "private.png"
-  },
-  "maryland": {
-   "displayName": "Maryland",
    "logoName": "private.png"
   },
   "may": {
@@ -16683,10 +16750,6 @@
    "displayName": "plaza",
    "logoName": "private.png"
   },
-  "plover": {
-   "displayName": "plover",
-   "logoName": "private.png"
-  },
   "pluto": {
    "displayName": "Pluto",
    "logoName": "private.png"
@@ -16849,10 +16912,6 @@
    "displayName": "sentry",
    "logoName": "private.png"
   },
-  "shoal": {
-   "displayName": "shoal",
-   "logoName": "private.png"
-  },
   "siege-tank": {
    "displayName": "Siege Tank",
    "logoName": "private.png"
@@ -16996,10 +17055,6 @@
    "displayName": "THUDM",
    "logoName": "thudm.png",
    "website": "https://huggingface.co/zai-org/GLM-4-32B-0414"
-  },
-  "titanium_pegasus": {
-   "displayName": "Titanium Pegasus",
-   "logoName": "private.png"
   },
   "tomato": {
    "displayName": "tomato",
