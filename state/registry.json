@@ -8875,6 +8875,94 @@
     "generatesAudio": false
    }
   },
+  "mistral-5-flash": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "mobileapps",
+     "agon_webapps",
+     "nativeapps",
+     "fullstack",
+     "agentic_gamedev",
+     "fullstack_gamedev",
+     "agon_godot",
+     "agentic_3d",
+     "agon_blender",
+     "agon_slides",
+     "agon_slides_html",
+     "agon_html",
+     "agon_dataviz",
+     "agon_code_art",
+     "agon_code_video",
+     "general_fallback",
+     "spreadsheet",
+     "agon_pdf",
+     "agon_video_edit"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "Mistral 5 Flash",
+   "id": "mistral-5-flash",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": true,
+   "provider": "mistral",
+   "router": false,
+   "vision": true
+  },
+  "mistral-5-nano": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "mobileapps",
+     "agon_webapps",
+     "nativeapps",
+     "fullstack",
+     "agentic_gamedev",
+     "fullstack_gamedev",
+     "agon_godot",
+     "agentic_3d",
+     "agon_blender",
+     "agon_slides",
+     "agon_slides_html",
+     "agon_html",
+     "agon_dataviz",
+     "agon_code_art",
+     "agon_code_video",
+     "general_fallback",
+     "spreadsheet",
+     "agon_pdf",
+     "agon_video_edit"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "Mistral 5 Nano",
+   "id": "mistral-5-nano",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": true,
+   "provider": "mistral",
+   "router": false,
+   "vision": true
+  },
   "mistral-large-2411": {
    "active": false,
    "arenas": {
@@ -14807,6 +14895,20 @@
   "mischief-1": {
    "video": {
     "perSecond": 0.01
+   }
+  },
+  "mistral-5-flash": {
+   "text": {
+    "cachedInput": 0.025,
+    "input": 0.21,
+    "output": 0.6
+   }
+  },
+  "mistral-5-nano": {
+   "text": {
+    "cachedInput": 0.0125,
+    "input": 0.105,
+    "output": 0.3
    }
   },
   "mistral-large-2411": {
