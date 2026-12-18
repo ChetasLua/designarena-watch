@@ -6,43 +6,6 @@
   },
   "embeds": [
    {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-11T00:43:16Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `arizona`",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 3900150,
-    "description": "**Gemini 4 Carbon** \u00b7 Google (`gemini-4-carbon`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "active",
-      "value": "False \u2192 True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-11T00:43:16Z",
-    "title": "\u270f\ufe0f Model changed: Gemini 4 Carbon",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 3900150,
     "description": "**Claude Fable 5.2** \u00b7 Anthropic (`claude-fable-5-2`)",
     "fields": [
@@ -3000,6 +2963,96 @@
     },
     "timestamp": "2026-12-18T02:30:47Z",
     "title": "\ud83c\udd95 New model: Mistral 5 Nano",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1096065,
+    "description": "**Seedance 2.6** \u00b7 ByteDance (`seedance-2.6`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "video, imagetovideo, multitovideo, multimodaltovideo"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "video perSecond 1.944"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-18T19:53:20Z",
+    "title": "\ud83c\udd95 New model: Seedance 2.6",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**HappyWan** \u00b7 Alibaba (`happy-wan`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "video, imagetovideo, videotovideo, multitovideo, multimodaltovideo"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "video perSecond 0.2, perSecondVideoToVideo 0.4"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-18T19:53:20Z",
+    "title": "\ud83c\udd95 New model: HappyWan",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**Gemini Helium** \u00b7 Google (`gemini-helium`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $1.5/$7.5 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-18T19:53:20Z",
+    "title": "\ud83c\udd95 New model: Gemini Helium",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],

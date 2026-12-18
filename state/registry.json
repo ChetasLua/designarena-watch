@@ -3822,6 +3822,53 @@
    "router": false,
    "vision": true
   },
+  "gemini-helium": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "agon_webapps",
+     "agon_slides",
+     "agon_slides_html",
+     "agon_dataviz",
+     "agon_godot",
+     "agentic_gamedev",
+     "agentic_3d",
+     "fullstack",
+     "fullstack_gamedev",
+     "mobileapps",
+     "nativeapps",
+     "agon_blender",
+     "agon_html",
+     "agon_code_art",
+     "agon_code_video",
+     "general_fallback",
+     "spreadsheet",
+     "agon_pdf",
+     "agon_video_edit"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "Gemini Helium",
+   "id": "gemini-helium",
+   "inputModalities": [
+    "text",
+    "image",
+    "video",
+    "audio",
+    "file"
+   ],
+   "openSource": false,
+   "provider": "google",
+   "router": false,
+   "vision": true
+  },
   "gemini-omni-flash-1.1": {
    "active": false,
    "arenas": {
@@ -6329,6 +6376,29 @@
    },
    "displayName": "Happy Horse 1.1",
    "id": "happy-horse-1.1",
+   "openSource": false,
+   "provider": "alibaba",
+   "router": false,
+   "video": {
+    "generatesAudio": true
+   }
+  },
+  "happy-wan": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "video",
+     "imagetovideo",
+     "videotovideo",
+     "multitovideo",
+     "multimodaltovideo"
+    ]
+   },
+   "display": {
+    "logoName": "alibaba.png"
+   },
+   "displayName": "HappyWan",
+   "id": "happy-wan",
    "openSource": false,
    "provider": "alibaba",
    "router": false,
@@ -11297,6 +11367,25 @@
     "generatesAudio": true
    }
   },
+  "seedance-2.6": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "video",
+     "imagetovideo",
+     "multitovideo",
+     "multimodaltovideo"
+    ]
+   },
+   "displayName": "Seedance 2.6",
+   "id": "seedance-2.6",
+   "openSource": false,
+   "provider": "bytedance",
+   "router": false,
+   "video": {
+    "generatesAudio": true
+   }
+  },
   "seedream-4.0": {
    "active": false,
    "arenas": {
@@ -13623,6 +13712,13 @@
     "output": 15
    }
   },
+  "gemini-helium": {
+   "text": {
+    "cachedInput": 0.075,
+    "input": 1.5,
+    "output": 7.5
+   }
+  },
   "gemini-omni-flash-1.1": {
    "video": {
     "perSecond": 0.1
@@ -14286,6 +14382,12 @@
   "happy-horse-1.1": {
    "video": {
     "perSecond": 0.18
+   }
+  },
+  "happy-wan": {
+   "video": {
+    "perSecond": 0.2,
+    "perSecondVideoToVideo": 0.4
    }
   },
   "hawaii": {
@@ -15490,6 +15592,11 @@
   "seedance-2.5": {
    "video": {
     "perSecond": 0.473
+   }
+  },
+  "seedance-2.6": {
+   "video": {
+    "perSecond": 1.944
    }
   },
   "seedream-4.0": {
