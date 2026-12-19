@@ -9413,6 +9413,30 @@
    "router": false,
    "vision": true
   },
+  "muse-glimmer-1.5": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "Muse Glimmer 1.5 (xhigh)",
+   "id": "muse-glimmer-1.5",
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "openSource": true,
+   "provider": "meta",
+   "router": false,
+   "vision": true
+  },
   "muse-glimmer-30b": {
    "active": true,
    "arenas": {
@@ -15124,6 +15148,13 @@
     "cachedInput": 0.002,
     "input": 0.07,
     "output": 0.35
+   }
+  },
+  "muse-glimmer-1.5": {
+   "text": {
+    "cachedInput": 0.04,
+    "input": 0.3,
+    "output": 1.2
    }
   },
   "muse-glimmer-30b": {

@@ -212,3 +212,4 @@
 {"type": "model_added", "model": {"id": "meshy-7.1-v2", "name": "Meshy 7.1", "lab": "Meshy", "provider": "meshy", "active": true, "openSource": false, "arenas": [], "price": {}}, "at": "2026-12-19T02:16:45Z"}
 {"type": "model_added", "model": {"id": "meshy-7.5", "name": "Meshy 7.5", "lab": "Meshy", "provider": "meshy", "active": true, "openSource": false, "arenas": [], "price": {}}, "at": "2026-12-19T02:16:45Z"}
 {"type": "model_removed", "model": {"id": "meshy-7.1", "name": "Meshy 7.1", "lab": "Meshy", "provider": "meshy", "active": true, "openSource": false, "arenas": [], "price": {}}, "at": "2026-12-19T02:16:45Z"}
+{"type": "model_added", "model": {"id": "muse-glimmer-1.5", "name": "Muse Glimmer 1.5 (xhigh)", "lab": "Meta", "provider": "meta", "active": true, "openSource": true, "arenas": ["website", "gamedev", "3d", "dataviz", "uicomponent", "svg"], "price": {"text": {"input": 0.3, "output": 1.2, "cachedInput": 0.04}}}, "at": "2026-12-19T14:02:54Z"}
