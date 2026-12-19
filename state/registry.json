@@ -8583,7 +8583,7 @@
    "router": false,
    "vision": false
   },
-  "meshy-7.1": {
+  "meshy-7.1-v2": {
    "active": true,
    "arenas": {
     "agents": [
@@ -8591,7 +8591,28 @@
     ]
    },
    "displayName": "Meshy 7.1",
-   "id": "meshy-7.1",
+   "id": "meshy-7.1-v2",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": false,
+   "provider": "meshy",
+   "router": false
+  },
+  "meshy-7.5": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "agon_blender"
+    ]
+   },
+   "displayName": "Meshy 7.5",
+   "id": "meshy-7.5",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
    "openSource": false,
    "provider": "meshy",
    "router": false
