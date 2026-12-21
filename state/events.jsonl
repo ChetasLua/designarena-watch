@@ -214,3 +214,167 @@
 {"type": "model_removed", "model": {"id": "meshy-7.1", "name": "Meshy 7.1", "lab": "Meshy", "provider": "meshy", "active": true, "openSource": false, "arenas": [], "price": {}}, "at": "2026-12-19T02:16:45Z"}
 {"type": "model_added", "model": {"id": "muse-glimmer-1.5", "name": "Muse Glimmer 1.5 (xhigh)", "lab": "Meta", "provider": "meta", "active": true, "openSource": true, "arenas": ["website", "gamedev", "3d", "dataviz", "uicomponent", "svg"], "price": {"text": {"input": 0.3, "output": 1.2, "cachedInput": 0.04}}}, "at": "2026-12-19T14:02:54Z"}
 {"type": "stealth_added", "codename": "lychee-fo4721", "displayName": "lychee-fo4721", "family": null, "family_siblings": [], "date_hint": null, "batch": ["lychee-fo4721"], "at": "2026-12-21T17:19:48Z"}
+{"type": "stealth_removed", "codename": "alaska", "first_seen": "2026-12-17T15:31:45Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "alpha_centauri", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "amber", "first_seen": "2026-08-30T21:16:42Z .. 2026-09-04T08:58:31Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "andromeda", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "apricot", "first_seen": "2026-08-05T06:31:33Z .. 2026-08-30T00:54:32Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "argon", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "arizona", "first_seen": "2026-11-11T00:43:16Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "aspen", "first_seen": "2026-10-09T17:32:30Z .. 2026-10-18T07:03:47Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "atrato", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "banshee_2", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "battlecruiser", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "beacon", "first_seen": "2026-09-09T04:22:48Z .. 2026-09-17T16:54:51Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "begonia", "first_seen": "2026-07-11T08:25:35Z .. 2026-07-20T02:34:20Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "birch", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "blizzard", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "bluebird", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "bluejay", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "buttercup", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "cabylon", "first_seen": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "cactus", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "calfhollow", "first_seen": "2026-10-31T05:29:49Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "callisto", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "cardinal", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "carnation", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "caterpillar", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "cedar", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "chocolate", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "chrysalis", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "cicada", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "clawl-alpha", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "clover", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "coffee", "first_seen": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "comet", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "cove", "first_seen": "2026-08-30T21:16:42Z .. 2026-09-04T08:58:31Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "cowhollow", "first_seen": "2026-10-31T00:06:15Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "cypress", "first_seen": "2026-10-09T17:32:30Z .. 2026-10-18T07:03:47Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "dahlia", "first_seen": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "drift", "first_seen": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "dune", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "dune_2", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "ember", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "emperor", "first_seen": "on or before 2026-03-30T06:23:10Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "firefly", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "fjord", "first_seen": "2026-12-15T08:01:27Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "gamma_enhanced", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "gamma_mcp", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "ghost", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "godwit", "first_seen": "2026-11-23T09:52:23Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "goldfish", "first_seen": "2026-10-08T00:20:23Z .. 2026-10-09T17:32:30Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "halifax", "first_seen": "2026-10-18T07:03:47Z .. 2026-10-20T22:29:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "hayes", "first_seen": "2026-10-31T00:06:15Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "hazelnut", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "hellbat", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "hellion", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "hemlock", "first_seen": "2026-10-20T22:29:33Z .. 2026-10-26T10:39:50Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "immortal", "first_seen": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "indigo", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "internal", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "jetty", "first_seen": "2026-12-09T13:33:04Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "jumbo-dungeness", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "june", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "jupiter", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "kansas", "first_seen": "2026-11-18T15:58:35Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "krypton", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "lantern", "first_seen": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "larch", "first_seen": "2026-10-20T22:29:33Z .. 2026-10-26T10:39:50Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "latte", "first_seen": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "lavacake", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "lemonade", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "levi", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "liberator", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "lighthouse", "first_seen": "2026-09-09T04:22:48Z .. 2026-09-17T16:54:51Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "lotus", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "lupine", "first_seen": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "lychee-dc13", "first_seen": "2026-12-10T04:31:00Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "lychee-de1", "first_seen": "2026-12-10T04:31:00Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "lychee-fo4721", "first_seen": "2026-12-21T17:19:48Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "magnolia_2k", "first_seen": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "manitoba", "first_seen": "2026-09-20T12:04:07Z .. 2026-10-08T00:20:23Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "maple", "first_seen": "2026-10-09T17:32:30Z .. 2026-10-18T07:03:47Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "marauder", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "marble", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "marigold", "first_seen": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "mars", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "may", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "medivac", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "mercury", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "michigan", "first_seen": "2026-12-14T10:45:48Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "mint", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "montana", "first_seen": "2026-11-07T02:56:38Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "montreal", "first_seen": "2026-09-20T12:04:07Z .. 2026-10-08T00:20:23Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "mousey", "first_seen": "2026-10-09T17:32:30Z .. 2026-10-18T07:03:47Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "nebraska", "first_seen": "2026-11-20T18:22:05Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "neptune", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "nova", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "oak", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "oakland", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "observer", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "obsidian", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "odysseus", "first_seen": "2026-08-30T00:54:32Z .. 2026-08-30T21:16:42Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "oracle", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "orange", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "pacheights", "first_seen": "2026-10-31T00:06:15Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "pearl", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "pepper", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "peppermint", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "pier", "first_seen": "2026-12-09T13:33:04Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "plaza", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "pluto", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "poppy", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "probe", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "quartz", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "raven", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "reaper", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "redwood", "first_seen": "2026-10-18T07:03:47Z .. 2026-10-20T22:29:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "reef", "first_seen": "2026-08-30T21:16:42Z .. 2026-09-04T08:58:31Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "rider", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "ristretto", "first_seen": "2026-08-05T06:31:33Z .. 2026-08-30T00:54:32Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "robin", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "ruby", "first_seen": "on or before 2026-03-30T06:23:10Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "salt", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "salvador", "first_seen": "2026-09-20T12:04:07Z .. 2026-10-08T00:20:23Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "sapphire", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "saturn", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "sausalito", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "seabed", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "seaside", "first_seen": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "sentry", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "siege-tank", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "silo", "first_seen": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "sleet", "first_seen": "2026-12-09T13:33:04Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "sparrow", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "spey", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "sprinter", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "stalker", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "stampede", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "stlouis", "first_seen": "2026-07-11T08:25:35Z .. 2026-07-20T02:34:20Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "storyteller", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "summit", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "sunrise", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "superstar", "first_seen": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "swan", "first_seen": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "texas", "first_seen": "2026-11-03T09:55:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "torch", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "utah", "first_seen": "2026-11-06T11:30:19Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "vanilla", "first_seen": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "vela", "first_seen": "2026-10-20T22:29:33Z .. 2026-10-26T10:39:50Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "venus", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "vermont", "first_seen": "2026-09-17T16:54:51Z .. 2026-09-20T12:04:07Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "viking", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "violet", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "virginia", "first_seen": "2026-11-17T00:24:39Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "vortex", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "warp", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "waterfront", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "wildflower", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "willow", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "xenon", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "yosemite", "first_seen": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "zealot", "first_seen": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "zenith_alpha", "first_seen": "on or before 2026-03-30T06:23:10Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "zinc", "first_seen": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "zingster", "first_seen": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}
+{"type": "stealth_removed", "codename": "zinnia", "first_seen": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z", "same_poll_new_models": [], "at": "2026-12-21T23:40:57Z"}

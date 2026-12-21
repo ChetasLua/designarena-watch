@@ -6,842 +6,6 @@
   },
   "embeds": [
    {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-12T23:47:54Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `wyoming`",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**Gemini 4 Hydrogen** \u00b7 Google (`gemini-4-hydrogen`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, uicomponent, gamedev, dataviz, 3d, svg, ascii"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $1.5/$7.5 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-12T23:47:54Z",
-    "title": "\ud83c\udd95 New model: Gemini 4 Hydrogen",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 3900150,
-    "description": "**Recraft V4.1 Flash** \u00b7 Recraft (`york`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "active",
-      "value": "True \u2192 False"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-12T23:47:54Z",
-    "title": "\u270f\ufe0f Model changed: Recraft V4.1 Flash",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 3900150,
-    "description": "**Qwen3 TTS Flash** \u00b7 active: True \u2192 False\n**Mercury 2** \u00b7 active: True \u2192 False\n**Muse Spark 1.1** \u00b7 arenas: \u22123d,dataviz,gamedev,svg,uicomponent,website\n**Ling-3.1-flash** \u00b7 active: True \u2192 False\n**Mistral Large 4 Preview** \u00b7 displayName: Mistral Large 4 \u2192 Mistral Large 4 Preview\n**Mistral Large 4 Preview** \u00b7 displayName: Mistral Large 4 \u2192 Mistral Large 4 Preview\n**Mercury 3** \u00b7 active: True \u2192 False\n**Ideogram Vector** \u00b7 active: True \u2192 False",
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-13T03:39:19Z",
-    "title": "\u270f\ufe0f 8 model rows changed",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Family",
-      "value": "elements \u2014 other live slots: argon, krypton, xenon, zinc"
-     },
-     {
-      "inline": true,
-      "name": "Hint",
-      "value": "suffix 1112 looks like Nov 12"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-13T11:34:21Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `lithium-1112`",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 16096779,
-    "description": "**Recraft V4.1 Flash V2** \u00b7 Recraft (`wyoming`)",
-    "fields": [
-     {
-      "inline": true,
-      "name": "Lab",
-      "value": "Recraft"
-     },
-     {
-      "inline": true,
-      "name": "Open weights",
-      "value": "False"
-     },
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "image"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "image perImage 0.007"
-     },
-     {
-      "inline": true,
-      "name": "Slot first seen",
-      "value": "2026-11-12T23:47:54Z"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-13T18:43:33Z",
-    "title": "\ud83c\udfad Revealed: `wyoming` \u2192 Recraft V4.1 Flash V2",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 16096779,
-    "description": "**Qwen4-Max** \u00b7 Alibaba (`washington`)",
-    "fields": [
-     {
-      "inline": true,
-      "name": "Lab",
-      "value": "Alibaba"
-     },
-     {
-      "inline": true,
-      "name": "Open weights",
-      "value": "False"
-     },
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, 3d, dataviz, gamedev, uicomponent, svg, ascii"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $1.5/$4.5 per M"
-     },
-     {
-      "inline": true,
-      "name": "Slot first seen",
-      "value": "2026-11-06T23:19:11Z"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-16T06:43:53Z",
-    "title": "\ud83c\udfad Revealed: `washington` \u2192 Qwen4-Max",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 15680580,
-    "description": "**Qwen Image 3 Pro** \u00b7 Alibaba (`qwen-image-3`)",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-16T06:43:53Z",
-    "title": "\u274c Model removed: Qwen Image 3 Pro",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-16T16:29:17Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `florida`",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Family",
-      "value": "places (US states) \u2014 other live slots: montana, texas, utah, vermont"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T00:24:39Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `virginia`",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**Hy4 Flash** \u00b7 Tencent (`hy4-flash`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $0.07/$0.281 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T00:24:39Z",
-    "title": "\ud83c\udd95 New model: Hy4 Flash",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 3900150,
-    "description": "**Ideogram Vector** \u00b7 Ideogram (`ideogram-vector-1`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "active",
-      "value": "False \u2192 True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T00:24:39Z",
-    "title": "\u270f\ufe0f Model changed: Ideogram Vector",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 16096779,
-    "description": "**SenseNova U1 Pro** \u00b7 SenseNova (`alabama`)",
-    "fields": [
-     {
-      "inline": true,
-      "name": "Lab",
-      "value": "SenseNova"
-     },
-     {
-      "inline": true,
-      "name": "Open weights",
-      "value": "False"
-     },
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "image, imagetoimage"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "image perImage 0.08"
-     },
-     {
-      "inline": true,
-      "name": "Slot first seen",
-      "value": "2026-11-03T09:55:33Z"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T08:16:25Z",
-    "title": "\ud83c\udfad Revealed: `alabama` \u2192 SenseNova U1 Pro",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1357990,
-    "description": "`sensenova` \u00b7 https://www.sensenova.ai",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T08:16:25Z",
-    "title": "\ud83c\udfe2 New lab on Design Arena: SenseNova",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 16096779,
-    "description": "**Kling Image 4.0** \u00b7 KlingAI (`florida`)",
-    "fields": [
-     {
-      "inline": true,
-      "name": "Lab",
-      "value": "KlingAI"
-     },
-     {
-      "inline": true,
-      "name": "Open weights",
-      "value": "False"
-     },
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "image, imagetoimage"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "image perImage 0.063, perImageEdit 0.066"
-     },
-     {
-      "inline": true,
-      "name": "Slot first seen",
-      "value": "2026-11-16T16:29:17Z"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T23:57:41Z",
-    "title": "\ud83c\udfad Revealed: `florida` \u2192 Kling Image 4.0",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**GPT-6.2 Astra** \u00b7 OpenAI (`gpt-6.2-astra`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, gamedev, 3d, dataviz, uicomponent, svg, ascii"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $8/$40 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T23:57:41Z",
-    "title": "\ud83c\udd95 New model: GPT-6.2 Astra",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**GPT-6.2 Sol** \u00b7 OpenAI (`gpt-6.2-sol`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, gamedev, 3d, dataviz, uicomponent, svg, ascii"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $2/$10 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T23:57:41Z",
-    "title": "\ud83c\udd95 New model: GPT-6.2 Sol",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**MAI-Image-2.7** \u00b7 Microsoft (`mai-image-2.7`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "image, logo, graphicdesign, imagetoimage"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "image perImage 0.035"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T23:57:41Z",
-    "title": "\ud83c\udd95 New model: MAI-Image-2.7",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**MAI-Image-2.7 Flash** \u00b7 Microsoft (`mai-image-2.7-flash`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "image, logo, graphicdesign, imagetoimage"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "image perImage 0.01"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-17T23:57:41Z",
-    "title": "\ud83c\udd95 New model: MAI-Image-2.7 Flash",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Family",
-      "value": "places (US states) \u2014 other live slots: montana, texas, utah, vermont, virginia"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-18T15:58:35Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `kansas`",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**Hy4 (Direct)** \u00b7 Tencent (`hy4-direct`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $0.834/$2.501 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-18T15:58:35Z",
-    "title": "\ud83c\udd95 New model: Hy4 (Direct)",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 1096065,
-    "description": "**Hy4 Flash (Direct)** \u00b7 Tencent (`hy4-flash-direct`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $0.07/$0.281 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-18T15:58:35Z",
-    "title": "\ud83c\udd95 New model: Hy4 Flash (Direct)",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 1096065,
-    "description": "**Gemini 4 Neon** \u00b7 Google (`gemini-4-neon`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, uicomponent, gamedev, dataviz, 3d, svg, ascii"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $3/$15 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-18T22:54:04Z",
-    "title": "\ud83c\udd95 New model: Gemini 4 Neon",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 3900150,
-    "description": "**Hume Octave 2** \u00b7 active: True \u2192 False\n**Arrow-1.0** \u00b7 active: True \u2192 False\n**Arrow 1.1** \u00b7 active: True \u2192 False\n**Arrow 1.1 Max** \u00b7 active: True \u2192 False\n**Cosmos 3 Super** \u00b7 active: True \u2192 False\n**Speech 2.6** \u00b7 active: True \u2192 False",
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-18T22:54:04Z",
-    "title": "\u270f\ufe0f 6 model rows changed",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 1096065,
-    "description": "**GPT-6.2 Astra (max)** \u00b7 OpenAI (`gpt-6.2-astra-max`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $8/$40 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-19T03:56:33Z",
-    "title": "\ud83c\udd95 New model: GPT-6.2 Astra (max)",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 1096065,
-    "description": "**Ideogram 4.6 (High)** \u00b7 Ideogram (`ideogram-4.6-high`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "image, imagetoimage"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "image perImage 0.1, perImageEdit 0.22"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-19T20:56:31Z",
-    "title": "\ud83c\udd95 New model: Ideogram 4.6 (High)",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 3900150,
-    "description": "**Canva Craft** \u00b7 Canva (`pelican`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "arenas",
-      "value": "+ imagetoimage"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-20T02:02:34Z",
-    "title": "\u270f\ufe0f Model changed: Canva Craft",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-20T18:22:05Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `nebraska`",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 3900150,
-    "description": "**Canva Craft** \u00b7 Canva (`pelican`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "arenas",
-      "value": "  \u2212 imagetoimage"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-20T18:22:05Z",
-    "title": "\u270f\ufe0f Model changed: Canva Craft",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 1096065,
-    "description": "**Inkling 2 Mini** \u00b7 Thinking Machines (`inkling-2-mini`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, 3d, uicomponent, dataviz, svg"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $0.15/$0.5 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-21T00:04:14Z",
-    "title": "\ud83c\udd95 New model: Inkling 2 Mini",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 3900150,
-    "description": "**Inkling 2 Mini** \u00b7 Thinking Machines (`inkling-2-mini`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "arenas",
-      "value": "+ gamedev"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-21T06:56:38Z",
-    "title": "\u270f\ufe0f Model changed: Inkling 2 Mini",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 3900150,
     "description": "**Gemini Omni Flash** \u00b7 Google (`gemini-omni-flash-2`)",
     "fields": [
@@ -2966,6 +2130,2947 @@
     },
     "timestamp": "2026-12-21T17:19:48Z",
     "title": "\ud83d\udd75\ufe0f New stealth model: `lychee-fo4721`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-17T15:31:45Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `alaska`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `alpha_centauri`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-08-30T21:16:42Z .. 2026-09-04T08:58:31Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `amber`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `andromeda`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-08-05T06:31:33Z .. 2026-08-30T00:54:32Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `apricot`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `argon`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-11T00:43:16Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `arizona`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-09T17:32:30Z .. 2026-10-18T07:03:47Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `aspen`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `atrato`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `banshee_2`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `battlecruiser`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-09-09T04:22:48Z .. 2026-09-17T16:54:51Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `beacon`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-11T08:25:35Z .. 2026-07-20T02:34:20Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `begonia`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `birch`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `blizzard`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `bluebird`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `bluejay`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `buttercup`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `cabylon`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `cactus`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-31T05:29:49Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `calfhollow`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `callisto`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `cardinal`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `carnation`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `caterpillar`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `cedar`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `chocolate`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `chrysalis`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `cicada`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `clawl-alpha`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `clover`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `coffee`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `comet`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-08-30T21:16:42Z .. 2026-09-04T08:58:31Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `cove`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-31T00:06:15Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `cowhollow`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-09T17:32:30Z .. 2026-10-18T07:03:47Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `cypress`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `dahlia`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `drift`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `dune`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `dune_2`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `ember`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "on or before 2026-03-30T06:23:10Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `emperor`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `firefly`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-15T08:01:27Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `fjord`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `gamma_enhanced`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `gamma_mcp`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `ghost`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-23T09:52:23Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `godwit`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-08T00:20:23Z .. 2026-10-09T17:32:30Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `goldfish`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-18T07:03:47Z .. 2026-10-20T22:29:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `halifax`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-31T00:06:15Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `hayes`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `hazelnut`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `hellbat`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `hellion`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-20T22:29:33Z .. 2026-10-26T10:39:50Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `hemlock`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `immortal`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `indigo`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `internal`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-09T13:33:04Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `jetty`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `jumbo-dungeness`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `june`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `jupiter`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-18T15:58:35Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `kansas`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `krypton`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `lantern`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-20T22:29:33Z .. 2026-10-26T10:39:50Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `larch`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `latte`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `lavacake`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `lemonade`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `levi`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `liberator`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-09-09T04:22:48Z .. 2026-09-17T16:54:51Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `lighthouse`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `lotus`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `lupine`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-10T04:31:00Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `lychee-dc13`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-10T04:31:00Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `lychee-de1`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-21T17:19:48Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `lychee-fo4721`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `magnolia_2k`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-09-20T12:04:07Z .. 2026-10-08T00:20:23Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `manitoba`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-09T17:32:30Z .. 2026-10-18T07:03:47Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `maple`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `marauder`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `marble`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `marigold`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `mars`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `may`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `medivac`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `mercury`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-14T10:45:48Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `michigan`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `mint`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-07T02:56:38Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `montana`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-09-20T12:04:07Z .. 2026-10-08T00:20:23Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `montreal`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-09T17:32:30Z .. 2026-10-18T07:03:47Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `mousey`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-20T18:22:05Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `nebraska`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `neptune`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `nova`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `oak`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `oakland`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `observer`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `obsidian`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-08-30T00:54:32Z .. 2026-08-30T21:16:42Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `odysseus`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `oracle`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `orange`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-31T00:06:15Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `pacheights`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `pearl`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `pepper`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `peppermint`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-09T13:33:04Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `pier`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `plaza`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `pluto`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `poppy`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `probe`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `quartz`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `raven`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `reaper`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-18T07:03:47Z .. 2026-10-20T22:29:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `redwood`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-08-30T21:16:42Z .. 2026-09-04T08:58:31Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `reef`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `rider`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-08-05T06:31:33Z .. 2026-08-30T00:54:32Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `ristretto`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `robin`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "on or before 2026-03-30T06:23:10Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `ruby`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `salt`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-09-20T12:04:07Z .. 2026-10-08T00:20:23Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `salvador`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `sapphire`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `saturn`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `sausalito`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `seabed`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `seaside`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `sentry`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `siege-tank`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `silo`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-12-09T13:33:04Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `sleet`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `sparrow`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `spey`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `sprinter`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `stalker`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `stampede`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-11T08:25:35Z .. 2026-07-20T02:34:20Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `stlouis`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `storyteller`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `summit`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `sunrise`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `superstar`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `swan`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-03T09:55:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `texas`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `torch`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-06T11:30:19Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `utah`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `vanilla`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-10-20T22:29:33Z .. 2026-10-26T10:39:50Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `vela`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `venus`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-09-17T16:54:51Z .. 2026-09-20T12:04:07Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `vermont`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `viking`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `violet`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-11-17T00:24:39Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `virginia`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `vortex`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `warp`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `waterfront`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `wildflower`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `willow`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `xenon`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `yosemite`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-05-24T04:33:36Z .. 2026-06-26T17:16:57Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `zealot`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "on or before 2026-03-30T06:23:10Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `zenith_alpha`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-20T02:34:20Z .. 2026-08-05T06:31:33Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `zinc`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-06-26T17:16:57Z .. 2026-07-05T16:01:28Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `zingster`",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 7041664,
+    "description": "The codename row was deleted without a model under that id.",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Slot first seen",
+      "value": "2026-07-05T16:01:28Z .. 2026-07-11T08:25:35Z"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-21T23:40:57Z",
+    "title": "\ud83e\udee5 Stealth slot removed: `zinnia`",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
