@@ -6,49 +6,6 @@
   },
   "embeds": [
    {
-    "color": 3900150,
-    "description": "**Gemini Omni Flash** \u00b7 Google (`gemini-omni-flash-2`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "arenas",
-      "value": "  \u2212 multimodaltovideo"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-21T15:08:19Z",
-    "title": "\u270f\ufe0f Model changed: Gemini Omni Flash",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 3900150,
-    "description": "**Happy Horse 1.1** \u00b7 Alibaba (`happy-horse-1.1`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "arenas",
-      "value": "  \u2212 multimodaltovideo"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-21T15:08:19Z",
-    "title": "\u270f\ufe0f Model changed: Happy Horse 1.1",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 9133302,
     "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
     "fields": [
@@ -5071,6 +5028,86 @@
     },
     "timestamp": "2026-12-21T23:40:57Z",
     "title": "\ud83e\udee5 Stealth slot removed: `zinnia`",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1096065,
+    "description": "**Claude Opus 5.6** \u00b7 Anthropic (`claude-opus-5-6`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $4/$20 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-22T04:16:39Z",
+    "title": "\ud83c\udd95 New model: Claude Opus 5.6",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**Claude Sonnet 5.6** \u00b7 Anthropic (`claude-sonnet-5-6`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $2/$10 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-22T04:16:39Z",
+    "title": "\ud83c\udd95 New model: Claude Sonnet 5.6",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 3900150,
+    "description": "**GLM 5 Turbo** \u00b7 Zhipu AI (`glm-5-turbo`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "active",
+      "value": "True \u2192 False"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-22T04:16:39Z",
+    "title": "\u270f\ufe0f Model changed: GLM 5 Turbo",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],

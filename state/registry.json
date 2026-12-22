@@ -1213,6 +1213,50 @@
    "router": false,
    "vision": true
   },
+  "claude-opus-5-6": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "mobileapps",
+     "agon_webapps",
+     "nativeapps",
+     "fullstack",
+     "agentic_gamedev",
+     "fullstack_gamedev",
+     "agon_godot",
+     "agentic_3d",
+     "agon_blender",
+     "agon_slides",
+     "agon_slides_html",
+     "agon_html",
+     "agon_dataviz",
+     "agon_code_art",
+     "agon_code_video",
+     "general_fallback",
+     "spreadsheet",
+     "agon_pdf",
+     "agon_video_edit"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "Claude Opus 5.6",
+   "id": "claude-opus-5-6",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": false,
+   "provider": "anthropic",
+   "router": false,
+   "vision": true
+  },
   "claude-pptx-opus": {
    "active": false,
    "arenas": {
@@ -1453,6 +1497,50 @@
    },
    "displayName": "Claude Sonnet 5.5",
    "id": "claude-sonnet-5-5",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": false,
+   "provider": "anthropic",
+   "router": false,
+   "vision": true
+  },
+  "claude-sonnet-5-6": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "mobileapps",
+     "agon_webapps",
+     "nativeapps",
+     "fullstack",
+     "agentic_gamedev",
+     "fullstack_gamedev",
+     "agon_godot",
+     "agentic_3d",
+     "agon_blender",
+     "agon_slides",
+     "agon_slides_html",
+     "agon_html",
+     "agon_dataviz",
+     "agon_code_art",
+     "agon_code_video",
+     "general_fallback",
+     "spreadsheet",
+     "agon_pdf",
+     "agon_video_edit"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "Claude Sonnet 5.6",
+   "id": "claude-sonnet-5-6",
    "inputModalities": [
     "text",
     "image"
@@ -4145,7 +4233,7 @@
    "router": false
   },
   "glm-5-turbo": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "website",
@@ -13086,6 +13174,14 @@
     "output": 20
    }
   },
+  "claude-opus-5-6": {
+   "text": {
+    "cacheWrite": 5,
+    "cachedInput": 0.2,
+    "input": 4,
+    "output": 20
+   }
+  },
   "claude-pptx-sonnet": {
    "slides": {
     "perDeck": 0.5
@@ -13138,6 +13234,14 @@
    }
   },
   "claude-sonnet-5-5": {
+   "text": {
+    "cacheWrite": 2.5,
+    "cachedInput": 0.1,
+    "input": 2,
+    "output": 10
+   }
+  },
+  "claude-sonnet-5-6": {
    "text": {
     "cacheWrite": 2.5,
     "cachedInput": 0.1,
