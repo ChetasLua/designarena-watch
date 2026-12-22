@@ -8,54 +8,6 @@
    {
     "color": 9133302,
     "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Family",
-      "value": "places (US states) \u2014 other live slots: kansas, montana, texas, utah, vermont, virginia"
-     },
-     {
-      "inline": false,
-      "name": "Added in the same poll",
-      "value": "`kentucky`, `ohio`"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-23T01:48:39Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `ohio`",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Added in the same poll",
-      "value": "`kentucky`, `ohio`"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-23T01:48:39Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `kentucky`",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
     "fields": [],
     "footer": {
      "text": "designarena.ai/api/registry"
@@ -5108,6 +5060,42 @@
     },
     "timestamp": "2026-12-22T04:16:39Z",
     "title": "\u270f\ufe0f Model changed: GLM 5 Turbo",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1096065,
+    "description": "**Claude Opus 5.6 (max)** \u00b7 Anthropic (`claude-opus-5-6-max`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $4/$20 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-22T23:20:49Z",
+    "title": "\ud83c\udd95 New model: Claude Opus 5.6 (max)",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],

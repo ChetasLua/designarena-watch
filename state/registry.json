@@ -1257,6 +1257,29 @@
    "router": false,
    "vision": true
   },
+  "claude-opus-5-6-max": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "Claude Opus 5.6 (max)",
+   "id": "claude-opus-5-6-max",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": false,
+   "provider": "anthropic",
+   "router": false,
+   "vision": true
+  },
   "claude-pptx-opus": {
    "active": false,
    "arenas": {
@@ -13175,6 +13198,14 @@
    }
   },
   "claude-opus-5-6": {
+   "text": {
+    "cacheWrite": 5,
+    "cachedInput": 0.2,
+    "input": 4,
+    "output": 20
+   }
+  },
+  "claude-opus-5-6-max": {
    "text": {
     "cacheWrite": 5,
     "cachedInput": 0.2,
