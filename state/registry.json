@@ -9070,6 +9070,24 @@
     "generatesAudio": false
    }
   },
+  "mischief-2": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "video",
+     "imagetovideo",
+     "multitovideo"
+    ]
+   },
+   "displayName": "Mischief 2",
+   "id": "mischief-2",
+   "openSource": false,
+   "provider": "tbc",
+   "router": false,
+   "video": {
+    "generatesAudio": true
+   }
+  },
   "mistral-5-flash": {
    "active": true,
    "arenas": {
@@ -15170,6 +15188,11 @@
   "mischief-1": {
    "video": {
     "perSecond": 0.01
+   }
+  },
+  "mischief-2": {
+   "video": {
+    "perSecond": 0.02
    }
   },
   "mistral-5-flash": {

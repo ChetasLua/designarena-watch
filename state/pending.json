@@ -6,26 +6,6 @@
   },
   "embeds": [
    {
-    "color": 9133302,
-    "description": "A new hidden codename slot appeared in Design Arena's public registry (private logo, no model row yet).",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-24T16:23:14Z",
-    "title": "\ud83d\udd75\ufe0f New stealth model: `iowa`",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 1096065,
     "description": "**Solar Mini 4.5 Preview** \u00b7 Upstage (`solar-mini4-5-preview`)",
     "fields": [
@@ -5068,6 +5048,42 @@
     },
     "timestamp": "2026-12-23T03:26:21Z",
     "title": "\u270f\ufe0f Model changed: Claude Opus 5.6",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1096065,
+    "description": "**Mischief 2** \u00b7 TBC (`mischief-2`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "video, imagetovideo, multitovideo"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "video perSecond 0.02"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-23T10:40:03Z",
+    "title": "\ud83c\udd95 New model: Mischief 2",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
