@@ -6966,6 +6966,29 @@
    "router": false,
    "vision": true
   },
+  "hy4.1-flash": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "Hy4.1 Flash",
+   "id": "hy4.1-flash",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": true,
+   "provider": "tencent",
+   "router": false,
+   "vision": true
+  },
   "idaho": {
    "active": true,
    "arenas": {
@@ -14683,6 +14706,13 @@
   },
   "hy4-flash-direct": {
    "text": {
+    "input": 0.07,
+    "output": 0.281
+   }
+  },
+  "hy4.1-flash": {
+   "text": {
+    "cachedInput": 0.003,
     "input": 0.07,
     "output": 0.281
    }
