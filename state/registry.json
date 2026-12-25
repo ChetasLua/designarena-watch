@@ -4387,7 +4387,7 @@
     "image",
     "video"
    ],
-   "openSource": false,
+   "openSource": true,
    "provider": "zhipu",
    "router": false,
    "vision": true
@@ -6969,6 +6969,27 @@
   "hy4.1-flash": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_webapps",
+     "agon_slides",
+     "agon_slides_html",
+     "agon_dataviz",
+     "agon_godot",
+     "agentic_gamedev",
+     "agentic_3d",
+     "fullstack",
+     "fullstack_gamedev",
+     "mobileapps",
+     "nativeapps",
+     "agon_blender",
+     "agon_html",
+     "agon_code_art",
+     "agon_code_video",
+     "general_fallback",
+     "spreadsheet",
+     "agon_pdf",
+     "agon_video_edit"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -7586,7 +7607,7 @@
    "vision": true
   },
   "kimi-k2.7-code": {
-   "active": true,
+   "active": false,
    "arenas": {
     "agents": [
      "agon_webapps",
@@ -12583,6 +12604,19 @@
    "provider": "mistral",
    "router": false
   },
+  "voxtral-mini-tts-3-1": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "tts"
+    ]
+   },
+   "displayName": "Voxtral Mini TTS 3.1",
+   "id": "voxtral-mini-tts-3-1",
+   "openSource": false,
+   "provider": "mistral",
+   "router": false
+  },
   "wan-2.2-a14b": {
    "active": true,
    "arenas": {
@@ -16061,6 +16095,12 @@
     "output": 0
    }
   },
+  "voxtral-mini-tts-3-1": {
+   "text": {
+    "input": 13,
+    "output": 0
+   }
+  },
   "wan-2.2-a14b": {
    "video": {
     "perSecond": 0.08
@@ -16757,9 +16797,9 @@
    "website": "https://www.xiaomi.com"
   },
   "zhipu": {
-   "displayName": "Zhipu AI",
+   "displayName": "Z.ai",
    "logoName": "zai-org.svg",
-   "website": "https://www.zhipu.ai/"
+   "website": "https://z.ai/"
   }
  }
 }
