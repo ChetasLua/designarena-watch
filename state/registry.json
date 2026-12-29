@@ -7718,6 +7718,51 @@
    "router": false,
    "vision": true
   },
+  "kimi-k3.2-flash": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "agon_webapps",
+     "agon_slides",
+     "agon_slides_html",
+     "agon_dataviz",
+     "agon_godot",
+     "agentic_gamedev",
+     "agentic_3d",
+     "fullstack",
+     "fullstack_gamedev",
+     "mobileapps",
+     "nativeapps",
+     "agon_blender",
+     "agon_html",
+     "agon_code_art",
+     "agon_code_video",
+     "general_fallback",
+     "spreadsheet",
+     "agon_pdf",
+     "agon_video_edit"
+    ],
+    "models": [
+     "website",
+     "gamedev",
+     "3d",
+     "dataviz",
+     "uicomponent",
+     "svg"
+    ]
+   },
+   "displayName": "Kimi K3.2 Flash",
+   "id": "kimi-k3.2-flash",
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "openSource": false,
+   "provider": "moonshot",
+   "router": false,
+   "vision": true
+  },
   "kling-o1-edit": {
    "active": true,
    "arenas": {
@@ -8309,6 +8354,28 @@
    "provider": "openai",
    "router": false,
    "vision": true
+  },
+  "magi-2": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "video",
+     "imagetovideo",
+     "multitovideo",
+     "multimodaltovideo"
+    ]
+   },
+   "display": {
+    "logoName": "sandai.png"
+   },
+   "displayName": "MAGI-2",
+   "id": "magi-2",
+   "openSource": true,
+   "provider": "sandai",
+   "router": false,
+   "video": {
+    "generatesAudio": true
+   }
   },
   "magic-patterns": {
    "active": true,
@@ -14933,6 +15000,13 @@
     "output": 10
    }
   },
+  "kimi-k3.2-flash": {
+   "text": {
+    "cachedInput": 0.006,
+    "input": 0.3,
+    "output": 1.2
+   }
+  },
   "kling-o1-edit": {
    "video": {
     "perSecond": 0.168
@@ -15073,6 +15147,11 @@
    "text": {
     "input": 1.75,
     "output": 14
+   }
+  },
+  "magi-2": {
+   "video": {
+    "perSecond": 0.1
    }
   },
   "magistral-medium-2509": {
@@ -16691,6 +16770,11 @@
   "same": {
    "displayName": "same",
    "logoName": "same-new.png"
+  },
+  "sandai": {
+   "displayName": "Sand AI",
+   "logoName": "sandai.png",
+   "website": "https://sand.ai"
   },
   "sensenova": {
    "displayName": "SenseNova",

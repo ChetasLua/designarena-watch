@@ -6,87 +6,6 @@
   },
   "embeds": [
    {
-    "color": 1096065,
-    "description": "**Mistral Large 4 (OSS)** \u00b7 Mistral (`mistral-large-4-oss`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "Arenas",
-      "value": "website, 3d, dataviz, gamedev, uicomponent, svg, ascii"
-     },
-     {
-      "inline": false,
-      "name": "Price",
-      "value": "text $0.7/$2.1 per M"
-     },
-     {
-      "inline": true,
-      "name": "Active",
-      "value": "True"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-26T02:25:39Z",
-    "title": "\ud83c\udd95 New model: Mistral Large 4 (OSS)",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 3900150,
-    "description": "**Mistral Large 4 (Oct Preview)** \u00b7 Mistral (`mistral-large-4-0`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "displayName",
-      "value": "Mistral Large 4 Preview \u2192 Mistral Large 4 (Oct Preview)"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-26T02:25:39Z",
-    "title": "\u270f\ufe0f Model changed: Mistral Large 4 (Oct Preview)",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 3900150,
-    "description": "**Mistral Large 4 (Oct Preview)** \u00b7 Mistral (`mistral-large-4-0-high`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "displayName",
-      "value": "Mistral Large 4 Preview \u2192 Mistral Large 4 (Oct Preview)"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-26T02:25:39Z",
-    "title": "\u270f\ufe0f Model changed: Mistral Large 4 (Oct Preview)",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 15680580,
-    "description": "**Mistral Large 4** \u00b7 Mistral (`mistral-large-4`)",
-    "fields": [],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-26T02:25:39Z",
-    "title": "\u274c Model removed: Mistral Large 4",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 3900150,
     "description": "**MiMo-V2.5-Pro** \u00b7 Xiaomi (`mimo-v2.5-pro`)",
     "fields": [
@@ -5067,6 +4986,80 @@
     },
     "timestamp": "2026-12-25T15:40:18Z",
     "title": "\u270f\ufe0f Model changed: GLM-5.4",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1096065,
+    "description": "**Kimi K3.2 Flash** \u00b7 Moonshot AI (`kimi-k3.2-flash`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "website, gamedev, 3d, dataviz, uicomponent, svg"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "text $0.3/$1.2 per M"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-29T03:33:00Z",
+    "title": "\ud83c\udd95 New model: Kimi K3.2 Flash",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1096065,
+    "description": "**MAGI-2** \u00b7 Sand AI (`magi-2`)",
+    "fields": [
+     {
+      "inline": false,
+      "name": "Arenas",
+      "value": "video, imagetovideo, multitovideo, multimodaltovideo"
+     },
+     {
+      "inline": false,
+      "name": "Price",
+      "value": "video perSecond 0.1"
+     },
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-29T03:33:00Z",
+    "title": "\ud83c\udd95 New model: MAGI-2",
+    "url": "https://www.designarena.ai/leaderboard"
+   },
+   {
+    "color": 1357990,
+    "description": "`sandai` \u00b7 https://sand.ai",
+    "fields": [],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-29T03:33:00Z",
+    "title": "\ud83c\udfe2 New lab on Design Arena: Sand AI",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],
