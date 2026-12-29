@@ -165,7 +165,8 @@
      "agentic_3d",
      "agon_dataviz",
      "agon_slides",
-     "agon_slides_html"
+     "agon_slides_html",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -373,6 +374,9 @@
   "beam-1.0": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "3d",
@@ -830,7 +834,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -880,6 +885,9 @@
   "claude-haiku-5-5": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "3d",
@@ -1085,7 +1093,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -1122,7 +1131,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -1148,6 +1158,9 @@
   "claude-opus-5-5": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "3d",
@@ -1462,7 +1475,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "3d",
@@ -1499,7 +1513,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -1674,6 +1689,9 @@
   "cortado": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -2536,7 +2554,8 @@
      "agentic_3d",
      "agon_dataviz",
      "agon_slides",
-     "agon_slides_html"
+     "agon_slides_html",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -2622,7 +2641,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ]
    },
    "displayName": "Muse Spark 1.1",
@@ -3666,7 +3686,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -3743,7 +3764,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -3782,7 +3804,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -3821,7 +3844,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -3860,7 +3884,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -3900,7 +3925,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -4280,7 +4306,8 @@
      "mobileapps",
      "nativeapps",
      "agentic_3d",
-     "agentic_gamedev"
+     "agentic_gamedev",
+     "agon_blender"
     ],
     "models": []
    },
@@ -4305,7 +4332,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -5312,7 +5340,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -5351,7 +5380,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -5381,7 +5411,8 @@
     "agents": [
      "agon_webapps",
      "fullstack",
-     "agon_godot"
+     "agon_godot",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -5439,7 +5470,8 @@
     "agents": [
      "agon_webapps",
      "fullstack",
-     "agon_godot"
+     "agon_godot",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -5468,7 +5500,8 @@
     "agents": [
      "agon_webapps",
      "fullstack",
-     "agon_godot"
+     "agon_godot",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -5497,7 +5530,8 @@
     "agents": [
      "agon_webapps",
      "fullstack",
-     "agon_godot"
+     "agon_godot",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -5551,7 +5585,8 @@
     "agents": [
      "agon_webapps",
      "fullstack",
-     "agon_godot"
+     "agon_godot",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -5959,7 +5994,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -6266,7 +6302,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -6288,6 +6325,9 @@
   "grok-4.7": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -6837,6 +6877,9 @@
   "hy3-direct": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -6875,6 +6918,9 @@
   "hy4": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -6898,6 +6944,9 @@
   "hy4-direct": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -6945,6 +6994,9 @@
   "hy4-flash-direct": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -7013,6 +7065,9 @@
   "idaho": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -7658,7 +7713,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -7695,7 +7751,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -8994,7 +9051,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -9033,7 +9091,8 @@
      "agentic_3d",
      "agon_dataviz",
      "agon_slides",
-     "agon_slides_html"
+     "agon_slides_html",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -9387,7 +9446,8 @@
    "active": true,
    "arenas": {
     "agents": [
-     "agon_webapps"
+     "agon_webapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -9622,7 +9682,8 @@
      "agentic_3d",
      "agon_dataviz",
      "agon_slides",
-     "agon_slides_html"
+     "agon_slides_html",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -9673,6 +9734,9 @@
   "muse-glimmer-30b": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -9748,7 +9812,8 @@
      "agentic_3d",
      "agon_dataviz",
      "agon_slides",
-     "agon_slides_html"
+     "agon_slides_html",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -9786,7 +9851,8 @@
      "agentic_3d",
      "agon_dataviz",
      "agon_slides",
-     "agon_slides_html"
+     "agon_slides_html",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -9815,7 +9881,8 @@
     "agents": [
      "agon_webapps",
      "fullstack",
-     "agon_godot"
+     "agon_godot",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -9842,6 +9909,9 @@
   "muse-spark-open": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -9866,6 +9936,9 @@
   "muse-wonder-1.0": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -9929,6 +10002,9 @@
   "nemotron-3-ultra-550b-a55b": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "3d",
@@ -9952,6 +10028,9 @@
   "nemotron-3.5-super-vl": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "3d",
@@ -10861,6 +10940,9 @@
   "qwen3.6-plus": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "3d",
@@ -10897,7 +10979,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -10921,6 +11004,9 @@
   "qwen3.7-plus": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "3d",
@@ -10956,7 +11042,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ]
    },
    "displayName": "Qwen3.8 Max",
@@ -10973,6 +11060,9 @@
   "qwen3.8-max-preview": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "gamedev",
@@ -11007,7 +11097,8 @@
      "agentic_3d",
      "agon_dataviz",
      "agon_slides",
-     "agon_slides_html"
+     "agon_slides_html",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -11899,7 +11990,8 @@
      "agentic_3d",
      "agon_dataviz",
      "agon_slides",
-     "agon_slides_html"
+     "agon_slides_html",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -11926,6 +12018,9 @@
   "solar-mini4": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "3d",
@@ -12080,6 +12175,9 @@
   "step-3.7-flash": {
    "active": true,
    "arenas": {
+    "agents": [
+     "agon_blender"
+    ],
     "models": [
      "website",
      "3d",
@@ -12902,7 +13000,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
@@ -12965,7 +13064,8 @@
      "fullstack",
      "fullstack_gamedev",
      "mobileapps",
-     "nativeapps"
+     "nativeapps",
+     "agon_blender"
     ],
     "models": [
      "website",
