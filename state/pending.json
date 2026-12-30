@@ -6,49 +6,6 @@
   },
   "embeds": [
    {
-    "color": 3900150,
-    "description": "**MiMo-V2.5-Pro** \u00b7 Xiaomi (`mimo-v2.5-pro`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "active",
-      "value": "True \u2192 False"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-26T11:17:30Z",
-    "title": "\u270f\ufe0f Model changed: MiMo-V2.5-Pro",
-    "url": "https://www.designarena.ai/leaderboard"
-   },
-   {
-    "color": 3900150,
-    "description": "**MiMo-V2.5** \u00b7 Xiaomi (`mimo-v2.5`)",
-    "fields": [
-     {
-      "inline": false,
-      "name": "active",
-      "value": "True \u2192 False"
-     }
-    ],
-    "footer": {
-     "text": "designarena.ai/api/registry"
-    },
-    "timestamp": "2026-11-26T11:17:30Z",
-    "title": "\u270f\ufe0f Model changed: MiMo-V2.5",
-    "url": "https://www.designarena.ai/leaderboard"
-   }
-  ],
-  "username": "Design Arena Watch"
- },
- {
-  "allowed_mentions": {
-   "parse": [],
-   "roles": []
-  },
-  "embeds": [
-   {
     "color": 16096779,
     "description": "**Ling 3.2 Flash** \u00b7 Ant Group (`lithium-1112`)",
     "fields": [
@@ -5060,6 +5017,32 @@
     },
     "timestamp": "2026-12-29T03:33:00Z",
     "title": "\ud83c\udfe2 New lab on Design Arena: Sand AI",
+    "url": "https://www.designarena.ai/leaderboard"
+   }
+  ],
+  "username": "Design Arena Watch"
+ },
+ {
+  "allowed_mentions": {
+   "parse": [],
+   "roles": []
+  },
+  "embeds": [
+   {
+    "color": 1096065,
+    "description": "**Ling-3.3-flash** \u00b7 Ant Group (`maine`)",
+    "fields": [
+     {
+      "inline": true,
+      "name": "Active",
+      "value": "True"
+     }
+    ],
+    "footer": {
+     "text": "designarena.ai/api/registry"
+    },
+    "timestamp": "2026-12-30T06:59:26Z",
+    "title": "\ud83c\udd95 New model: Ling-3.3-flash",
     "url": "https://www.designarena.ai/leaderboard"
    }
   ],

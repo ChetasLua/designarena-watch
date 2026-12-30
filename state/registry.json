@@ -8695,6 +8695,26 @@
    "provider": "microsoft",
    "router": false
   },
+  "maine": {
+   "active": true,
+   "arenas": {
+    "agents": [
+     "agon_godot",
+     "agon_blender",
+     "mobileapps"
+    ]
+   },
+   "displayName": "Ling-3.3-flash",
+   "id": "maine",
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "openSource": false,
+   "provider": "antgroup",
+   "router": false,
+   "vision": true
+  },
   "mantis": {
    "active": true,
    "arenas": {
