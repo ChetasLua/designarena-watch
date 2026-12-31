@@ -8710,7 +8710,7 @@
     "text",
     "image"
    ],
-   "openSource": false,
+   "openSource": true,
    "provider": "antgroup",
    "router": false,
    "vision": true
