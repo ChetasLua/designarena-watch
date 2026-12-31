@@ -10694,6 +10694,20 @@
    "provider": "alibaba",
    "router": false
   },
+  "qwen-image-3.5": {
+   "active": true,
+   "arenas": {
+    "models": [
+     "image",
+     "imagetoimage"
+    ]
+   },
+   "displayName": "Qwen Image 3.5",
+   "id": "qwen-image-3.5",
+   "openSource": false,
+   "provider": "alibaba",
+   "router": false
+  },
   "qwen-image-edit": {
    "active": false,
    "arenas": {
@@ -15791,6 +15805,12 @@
   "qwen-image-3.0-pro": {
    "image": {
     "perImage": 0.075
+   }
+  },
+  "qwen-image-3.5": {
+   "image": {
+    "perImage": 0.024,
+    "perImageEdit": 0.032
    }
   },
   "qwen-image-edit": {

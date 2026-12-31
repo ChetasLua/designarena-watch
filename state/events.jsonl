@@ -392,3 +392,4 @@
 {"type": "model_added", "model": {"id": "magi-2", "name": "MAGI-2", "lab": "Sand AI", "provider": "sandai", "active": true, "openSource": true, "arenas": ["video", "imagetovideo", "multitovideo", "multimodaltovideo"], "price": {"video": {"perSecond": 0.1}}}, "at": "2026-12-29T03:33:00Z"}
 {"type": "provider_added", "provider": "sandai", "displayName": "Sand AI", "website": "https://sand.ai", "at": "2026-12-29T03:33:00Z"}
 {"type": "model_added", "model": {"id": "maine", "name": "Ling-3.3-flash", "lab": "Ant Group", "provider": "antgroup", "active": true, "openSource": false, "arenas": [], "price": {}}, "at": "2026-12-30T06:59:26Z"}
+{"type": "model_added", "model": {"id": "qwen-image-3.5", "name": "Qwen Image 3.5", "lab": "Alibaba", "provider": "alibaba", "active": true, "openSource": false, "arenas": ["image", "imagetoimage"], "price": {"image": {"perImage": 0.024, "perImageEdit": 0.032}}}, "at": "2026-12-31T01:41:50Z"}
