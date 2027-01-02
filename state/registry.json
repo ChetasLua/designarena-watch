@@ -6759,7 +6759,7 @@
    "router": false
   },
   "hume_evi": {
-   "active": true,
+   "active": false,
    "arenas": {
     "models": [
      "sts"
@@ -15910,7 +15910,8 @@
   },
   "qwen3.8-max-preview": {
    "text": {
-    "input": 1.2,
+    "cachedInput": 0.25,
+    "input": 2,
     "output": 6
    }
   },
